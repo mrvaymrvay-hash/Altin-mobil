@@ -1663,6 +1663,635 @@ td,th{
 </script>
 
 <!-- V10.8.1 PANEL SONU -->
+  <!-- V11.5 PIYASA ANALIZ MERKEZI -->
+
+<style>
+#analiz115 {
+    background:#090909;
+    border:1px solid #66552d;
+    border-radius:12px;
+    color:#d4af37;
+    padding:14px;
+    margin:16px auto;
+    width:calc(100% - 20px);
+    max-width:1100px;
+    box-sizing:border-box;
+    font-family:Arial,sans-serif;
+}
+#analiz115 h2 {
+    font-size:17px;
+    text-align:center;
+    color:#d4af37;
+}
+#analiz115 .pgrid {
+    display:grid;
+    grid-template-columns:repeat(2,minmax(0,1fr));
+    gap:8px;
+}
+#analiz115 .pcard {
+    background:#151515;
+    border:1px solid #504328;
+    border-radius:8px;
+    text-align:center;
+    padding:14px 5px;
+}
+#analiz115 small {
+    color:#b0b0b0;
+    font-size:11px;
+}
+#analiz115 strong {
+    display:block;
+    margin-top:9px;
+    font-size:19px;
+    overflow-wrap:anywhere;
+}
+#analiz115 .prow {
+    display:flex;
+    justify-content:space-between;
+    gap:10px;
+    padding:12px 0;
+    border-bottom:1px solid #292929;
+    font-size:12px;
+}
+#analiz115 .pnote {
+    font-size:11px;
+    color:#b0b0b0;
+    line-height:1.6;
+    margin-top:12px;
+}
+#analiz115 button {
+    background:#d4af37;
+    color:#111;
+    border:0;
+    border-radius:7px;
+    padding:12px;
+    width:100%;
+    margin:12px 0;
+    font-weight:bold;
+    cursor:pointer;
+}
+@media(min-width:700px) {
+    #analiz115 .pgrid {
+        grid-template-columns:repeat(3,minmax(0,1fr));
+    }
+}
+</style>
+
+<section id="analiz115">
+
+<h2>ONS ALTIN PİYASA ANALİZİ</h2>
+
+<button id="p115-toggle">
+    Analizi başlat
+</button>
+
+<div class="pgrid">
+
+    <div class="pcard">
+        <small>5 DAKİKALIK DEĞİŞİM</small>
+        <strong id="p115-5">—</strong>
+    </div>
+
+    <div class="pcard">
+        <small>15 DAKİKALIK DEĞİŞİM</small>
+        <strong id="p115-15">—</strong>
+    </div>
+
+    <div class="pcard">
+        <small>60 DAKİKALIK DEĞİŞİM</small>
+        <strong id="p115-60">—</strong>
+    </div>
+
+    <div class="pcard">
+        <small>ALIŞ SATIŞ MAKASI</small>
+        <strong id="p115-spread">—</strong>
+    </div>
+
+    <div class="pcard">
+        <small>60 DK. GÖZLENEN EN DÜŞÜK</small>
+        <strong id="p115-support">—</strong>
+    </div>
+
+    <div class="pcard">
+        <small>60 DK. GÖZLENEN EN YÜKSEK</small>
+        <strong id="p115-resistance">—</strong>
+    </div>
+
+</div>
+
+<div class="prow">
+    <span>Bağlantı</span>
+    <span id="p115-status">Kapalı</span>
+</div>
+
+<div class="prow">
+    <span>Veri durumu</span>
+    <span id="p115-fresh">Bekleniyor</span>
+</div>
+
+<div class="prow">
+    <span>15 dakikalık piyasa yönü</span>
+    <span id="p115-trend">—</span>
+</div>
+
+<div class="prow">
+    <span>Ani fiyat hareketi</span>
+    <span id="p115-alert">—</span>
+</div>
+
+<div class="prow">
+    <span>Son fiyat zamanı</span>
+    <span id="p115-time">—</span>
+</div>
+
+<div class="pnote">
+    Analiz gözlenen ons orta fiyatından hesaplanır.
+    En düşük ve en yüksek değerler destek ve
+    direnç için yalnızca gözlem bölgeleridir.
+    Kesin tahmin veya alım-satım sinyali değildir.
+    Analiz sayfa açıkken çalışır.
+</div>
+
+</section>
+
+<script src="https://cdn.socket.io/4.7.4/socket.io.min.js"></script>
+
+<script>
+(function(){
+
+    const el = id =>
+        document.getElementById("p115-"+id);
+
+    let socket = null;
+    let prices = [];
+    let last = null;
+    let active = false;
+
+    const minute = 60000;
+
+    function show(id,value,color="#d4af37"){
+
+        el(id).textContent = value;
+        el(id).style.color = color;
+
+    }
+
+    function number(value){
+
+        if(typeof value === "number"){
+            return value;
+        }
+
+        if(typeof value !== "string"){
+            return NaN;
+        }
+
+        let s = value.trim();
+
+        if(s.includes(",") && s.includes(".")){
+
+            if(s.lastIndexOf(",") >
+               s.lastIndexOf(".")){
+
+                s = s.replace(/\./g,"")
+                     .replace(",",".");
+
+            }else{
+
+                s = s.replace(/,/g,"");
+
+            }
+
+        }else{
+
+            s = s.replace(",",".");
+
+        }
+
+        if(!s) return NaN;
+
+        return Number(s);
+
+    }
+
+    function parseTime(value){
+
+        if(typeof value !== "string"){
+            return NaN;
+        }
+
+        const s = value.trim();
+
+        const match = s.match(
+            /^(\d{2})-(\d{2})-(\d{4}) (\d{2}):(\d{2}):(\d{2})$/
+        );
+
+        if(match){
+
+            const iso =
+                match[3]+"-"+match[2]+"-"+match[1]
+                +"T"+match[4]+":"+match[5]+":"
+                +match[6]+"+03:00";
+
+            return Date.parse(iso);
+
+        }
+
+        if(/(?:Z|[+-]\d{2}:\d{2})$/.test(s)){
+            return Date.parse(s);
+        }
+
+        return NaN;
+
+    }
+
+    function usd(n){
+
+        return n.toLocaleString("tr-TR",{
+            minimumFractionDigits:2,
+            maximumFractionDigits:2
+        })+" $";
+
+    }
+
+    function clearMetrics(){
+
+        ["5","15","60","spread",
+         "support","resistance",
+         "trend","alert"].forEach(
+            id=>show(id,"—")
+         );
+
+    }
+
+    function change(minutes){
+
+        if(!last) return null;
+
+        const target =
+            last.time-minutes*minute;
+
+        const past = prices.filter(
+            p=>p.time<=target
+        ).at(-1);
+
+        if(!past) return null;
+
+        if(target-past.time>minute){
+            return null;
+        }
+
+        const series = prices.filter(
+            p=>p.time>=past.time
+        );
+
+        for(let i=1;i<series.length;i++){
+
+            if(
+                series[i].time-
+                series[i-1].time>2*minute
+            ){
+                return null;
+            }
+
+        }
+
+        return 100*(last.mid/past.mid-1);
+
+    }
+
+    function displayChange(id,value){
+
+        if(value===null){
+
+            show(id,"Veri bekleniyor","#999");
+            return;
+
+        }
+
+        const color =
+            value>0 ? "#22c55e" :
+            value<0 ? "#ef4444" :
+            "#d4af37";
+
+        show(
+            id,
+            (value>0?"+":"")+
+            value.toFixed(3)+"%",
+            color
+        );
+
+    }
+
+    function update(){
+
+        if(!active || !last){
+            clearMetrics();
+            return;
+        }
+
+        const age =
+            (Date.now()-last.time)/1000;
+
+        if(age<0 || age>120){
+
+            show(
+                "fresh",
+                "ESKİ VERİ",
+                "#ef4444"
+            );
+
+            clearMetrics();
+            return;
+
+        }
+
+        show(
+            "fresh",
+            "GÜNCEL",
+            "#22c55e"
+        );
+
+        const c5 = change(5);
+        const c15 = change(15);
+        const c60 = change(60);
+
+        displayChange("5",c5);
+        displayChange("15",c15);
+        displayChange("60",c60);
+
+        const spread =
+            last.ask-last.bid;
+
+        show("spread",usd(spread));
+
+        if(c15===null){
+
+            show(
+                "trend",
+                "Veri bekleniyor",
+                "#999"
+            );
+
+        }else if(c15>0.10){
+
+            show(
+                "trend",
+                "YÜKSELİŞ",
+                "#22c55e"
+            );
+
+        }else if(c15 < -0.10){
+
+            show(
+                "trend",
+                "DÜŞÜŞ",
+                "#ef4444"
+            );
+
+        }else{
+
+            show(
+                "trend",
+                "YATAY",
+                "#d4af37"
+            );
+
+        }
+
+        if(c5===null){
+
+            show("alert","Veri bekleniyor","#999");
+
+        }else if(c5>=0.30){
+
+            show("alert","HIZLI YÜKSELİŞ","#22c55e");
+
+        }else if(c5<=-0.30){
+
+            show("alert","HIZLI DÜŞÜŞ","#ef4444");
+
+        }else{
+
+            show("alert","Eşik aşılmadı","#999");
+
+        }
+
+        if(c60!==null){
+
+            const values = prices
+                .filter(
+                    p=>p.time>=last.time-60*minute
+                )
+                .map(p=>p.mid);
+
+            if(values.length){
+
+                show(
+                    "support",
+                    usd(Math.min(...values))
+                );
+
+                show(
+                    "resistance",
+                    usd(Math.max(...values))
+                );
+
+            }
+
+        }else{
+
+            show("support","Veri bekleniyor","#999");
+            show("resistance","Veri bekleniyor","#999");
+
+        }
+
+    }
+
+    function receive(message){
+
+        if(!active) return;
+
+        if(typeof message==="string"){
+
+            try{
+                message=JSON.parse(message);
+            }catch{
+                return;
+            }
+
+        }
+
+        const item=message?.data?.ONS;
+
+        if(!item) return;
+
+        const bid=number(item.alis);
+        const ask=number(item.satis);
+
+        const time=parseTime(
+            item.tarih || item.kayit_tarihi
+        );
+
+        if(
+            !Number.isFinite(bid) ||
+            !Number.isFinite(ask) ||
+            !Number.isFinite(time) ||
+            bid<=0 ||
+            ask<bid ||
+            time>Date.now()
+        ){
+            return;
+        }
+
+        if(last && time<=last.time){
+            return;
+        }
+
+        last={
+            time,
+            bid,
+            ask,
+            mid:(bid+ask)/2
+        };
+
+        prices.push(last);
+
+        prices=prices.filter(
+            p=>p.time>=time-62*minute
+        );
+
+        show(
+            "time",
+            new Date(time).toLocaleString(
+                "tr-TR",{
+                    timeZone:"Europe/Istanbul"
+                }
+            )
+        );
+
+        update();
+
+    }
+
+    function start(){
+
+        if(active) return;
+
+        if(typeof io!=="function"){
+
+            show(
+                "status",
+                "Bağlantı kütüphanesi yok",
+                "#ef4444"
+            );
+
+            return;
+
+        }
+
+        active=true;
+        prices=[];
+        last=null;
+
+        el("toggle").textContent=
+            "Analizi durdur";
+
+        show(
+            "status",
+            "Bağlanıyor",
+            "#eab308"
+        );
+
+        socket=io(
+            "https://hrmsocketonly.haremaltin.com",{
+                transports:["websocket"],
+                reconnection:true,
+                timeout:15000
+            }
+        );
+
+        socket.on("connect",()=>{
+
+            show(
+                "status",
+                "BAĞLI",
+                "#22c55e"
+            );
+
+        });
+
+        socket.on("price_changed",receive);
+
+        socket.on("disconnect",()=>{
+
+            show(
+                "status",
+                "BAĞLANTI KESİLDİ",
+                "#ef4444"
+            );
+
+            prices=[];
+            last=null;
+
+            show("fresh","Bekleniyor","#999");
+            clearMetrics();
+
+        });
+
+        socket.on("connect_error",()=>{
+
+            show(
+                "status",
+                "BAĞLANTI HATASI",
+                "#ef4444"
+            );
+
+        });
+
+    }
+
+    function stop(){
+
+        active=false;
+
+        if(socket){
+
+            socket.removeAllListeners();
+            socket.disconnect();
+            socket=null;
+
+        }
+
+        last=null;
+        prices=[];
+
+        clearMetrics();
+
+        show("status","Kapalı","#999");
+        show("fresh","Bekleniyor","#999");
+        show("time","—");
+
+        el("toggle").textContent=
+            "Analizi başlat";
+
+    }
+
+    el("toggle").addEventListener(
+        "click",
+        ()=>active?stop():start()
+    );
+
+    setInterval(update,5000);
+
+    window.addEventListener(
+        "pagehide",stop
+    );
+
+})();
+</script>
+
+<!-- V11.5 PIYASA ANALIZ MERKEZI SONU -->
 </body>
 </html>
 
