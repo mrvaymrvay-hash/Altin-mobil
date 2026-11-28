@@ -1,0 +1,104 @@
+{
+  "surum": "V9.3",
+  "guncelleme": "2026-11-28T07:58:45.171426+00:00",
+  "haber_sayisi": 9,
+  "kaynak_durumu": [
+    {
+      "kaynak": "FED",
+      "durum": "BASARILI",
+      "haber_sayisi": 1
+    },
+    {
+      "kaynak": "ECB",
+      "durum": "BASARILI",
+      "haber_sayisi": 8
+    },
+    {
+      "kaynak": "Birlesmis Milletler",
+      "durum": "ERISIM HATASI"
+    }
+  ],
+  "haberler": [
+    {
+      "kaynak": "ECB",
+      "kategori": "Avrupa ekonomisi",
+      "baslik": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
+      "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
+      "tarih": "2026-11-27T14:00:00+00:00",
+      "olasi_etki": "Euro ve faiz etkisi incelenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "ECB",
+      "kategori": "Avrupa ekonomisi",
+      "baslik": "ECB Consumer Expectations Survey results – October 2026",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
+      "tarih": "2026-11-27T09:00:00+00:00",
+      "olasi_etki": "Euro ve faiz etkisi incelenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "ECB",
+      "kategori": "Avrupa ekonomisi",
+      "baslik": "Meeting of 28-29 October 2026",
+      "link": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
+      "tarih": "2026-11-26T12:30:00+00:00",
+      "olasi_etki": "Euro ve faiz etkisi incelenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "ECB",
+      "kategori": "Avrupa ekonomisi",
+      "baslik": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
+      "tarih": "2026-11-25T17:30:00+00:00",
+      "olasi_etki": "Euro ve faiz etkisi incelenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "ECB",
+      "kategori": "Avrupa ekonomisi",
+      "baslik": "Card payments edge past cash in shops; euro area consumers want both",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html",
+      "tarih": "2026-11-25T10:00:00+00:00",
+      "olasi_etki": "Euro ve faiz etkisi incelenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "FED",
+      "kategori": "Para politikasi",
+      "baslik": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
+      "tarih": "2026-11-24T19:00:00+00:00",
+      "olasi_etki": "Faiz ve dolar etkisi incelenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "ECB",
+      "kategori": "Avrupa ekonomisi",
+      "baslik": "Boris Vujčić: Resilience in an age of shocks: lessons from central and eastern Europe",
+      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261124~17928e5456.en.html",
+      "tarih": "2026-11-24T11:00:00+00:00",
+      "olasi_etki": "Euro ve faiz etkisi incelenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "ECB",
+      "kategori": "Avrupa ekonomisi",
+      "baslik": "Philip R. Lane: Climate change and monetary policy",
+      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261123~b5816801a0.en.pdf",
+      "tarih": "2026-11-23T14:30:00+00:00",
+      "olasi_etki": "Euro ve faiz etkisi incelenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "ECB",
+      "kategori": "Avrupa ekonomisi",
+      "baslik": "ECB expands acceptance of DLT-based assets as eligible Eurosystem collateral",
+      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
+      "tarih": "2026-11-23T10:00:00+00:00",
+      "olasi_etki": "Euro ve faiz etkisi incelenmeli",
+      "yon": "BELIRSIZ"
+    }
+  ]
+}
