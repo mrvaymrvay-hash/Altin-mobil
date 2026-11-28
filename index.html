@@ -1313,6 +1313,356 @@ td,th{
 
 })();
 </script>
+  <!-- V10.8.1 YAPAY ZEKA DURUM PANELI -->
+
+<style>
+#ai1081 {
+    background: #090909;
+    color: #d4af37;
+    border: 1px solid #66552d;
+    border-radius: 12px;
+    padding: 14px;
+    margin: 16px auto;
+    width: calc(100% - 20px);
+    max-width: 1100px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+#ai1081 * {
+    box-sizing: border-box;
+}
+
+#ai1081 h2 {
+    font-size: 16px;
+    color: #d4af37;
+    text-align: center;
+    margin: 4px 0 16px;
+    letter-spacing: .5px;
+}
+
+#ai1081 .ai-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0,1fr));
+    gap: 8px;
+}
+
+#ai1081 .ai-card {
+    background: #151515;
+    border: 1px solid #504328;
+    border-radius: 8px;
+    padding: 14px 5px;
+    text-align: center;
+}
+
+#ai1081 .ai-label {
+    color: #b0b0b0;
+    font-size: 12px;
+}
+
+#ai1081 .ai-number {
+    display: block;
+    font-size: 30px;
+    font-weight: bold;
+    margin-top: 8px;
+}
+
+#ai1081 .ai-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding: 11px 0;
+    border-bottom: 1px solid #292929;
+    font-size: 12px;
+}
+
+#ai1081 .ai-row span:first-child {
+    color: #b0b0b0;
+}
+
+#ai1081 .ai-row strong {
+    text-align: right;
+    overflow-wrap: anywhere;
+}
+
+#ai1081 .ai-warning {
+    background: #1c180d;
+    border: 1px solid #655323;
+    border-radius: 7px;
+    color: #eab308;
+    padding: 12px;
+    font-size: 12px;
+    line-height: 1.6;
+    margin-top: 12px;
+}
+
+#ai1081 .ai-update {
+    color: #999;
+    font-size: 11px;
+    line-height: 1.5;
+    text-align: center;
+    margin-top: 12px;
+}
+
+@media (min-width: 650px) {
+    #ai1081 .ai-grid {
+        grid-template-columns: repeat(4,minmax(0,1fr));
+    }
+}
+</style>
+
+<section id="ai1081">
+
+    <h2>GÜNLÜK YAPAY ZEKÂ SİSTEMİ</h2>
+
+    <div class="ai-grid">
+
+        <div class="ai-card">
+            <span class="ai-label">
+                TOPLAM TAHMİN
+            </span>
+            <span class="ai-number" id="ai1081-total">
+                —
+            </span>
+        </div>
+
+        <div class="ai-card">
+            <span class="ai-label">
+                DOĞRULANAN
+            </span>
+            <span class="ai-number"
+                  id="ai1081-verified"
+                  style="color:#22c55e">
+                —
+            </span>
+        </div>
+
+        <div class="ai-card">
+            <span class="ai-label">
+                BEKLEYEN
+            </span>
+            <span class="ai-number"
+                  id="ai1081-pending"
+                  style="color:#eab308">
+                —
+            </span>
+        </div>
+
+        <div class="ai-card">
+            <span class="ai-label">
+                GEÇERSİZ
+            </span>
+            <span class="ai-number"
+                  id="ai1081-invalid"
+                  style="color:#ef4444">
+                —
+            </span>
+        </div>
+
+    </div>
+
+    <div class="ai-row">
+        <span>Model sürümü</span>
+        <strong id="ai1081-model">—</strong>
+    </div>
+
+    <div class="ai-row">
+        <span>Sistem sürümü</span>
+        <strong>V10.8.1</strong>
+    </div>
+
+    <div class="ai-row">
+        <span>Veri bağlantısı</span>
+        <strong id="ai1081-connection"
+                style="color:#eab308"
+                aria-live="polite">
+            Bağlanıyor...
+        </strong>
+    </div>
+
+    <div class="ai-row">
+        <span>Model durumu</span>
+        <strong style="color:#eab308">
+            Araştırma aşamasında
+        </strong>
+    </div>
+
+    <div class="ai-row">
+        <span>Canlı model onayı</span>
+        <strong style="color:#ef4444">
+            HAYIR
+        </strong>
+    </div>
+
+    <div class="ai-warning"
+         id="ai1081-warning">
+
+        Bağımsız tahmin sonuçları bekleniyor.
+        Bu sistem henüz onaylı alım-satım
+        sinyali üretmemektedir.
+
+    </div>
+
+    <div class="ai-update"
+         id="ai1081-update">
+        Güncelleme bilgisi bekleniyor...
+    </div>
+
+</section>
+
+<script>
+(function () {
+
+    const get = id =>
+        document.getElementById("ai1081-" + id);
+
+    let loading = false;
+
+    async function updateAI1081() {
+
+        if (loading) return;
+        loading = true;
+
+        try {
+
+            const url = new URL(
+                "./v108_data/sistem_durum.json",
+                window.location.href
+            );
+
+            url.searchParams.set(
+                "t",
+                Date.now().toString()
+            );
+
+            const response = await fetch(url, {
+                cache: "no-store"
+            });
+
+            if (!response.ok) {
+                throw new Error(
+                    "HTTP " + response.status
+                );
+            }
+
+            const data = await response.json();
+
+            const numbers = [
+                data.toplam_tahmin,
+                data.dogrulanan,
+                data.bekleyen,
+                data.gecersiz
+            ];
+
+            if (!numbers.every(
+                n => Number.isInteger(n) && n >= 0
+            )) {
+                throw new Error("Geçersiz veri");
+            }
+
+            if (
+                data.toplam_tahmin !==
+                data.dogrulanan +
+                data.bekleyen +
+                data.gecersiz
+            ) {
+                throw new Error("Veri toplamı uyumsuz");
+            }
+
+            const date = new Date(
+                data.guncelleme_utc
+            );
+
+            if (!Number.isFinite(date.getTime())) {
+                throw new Error("Geçersiz tarih");
+            }
+
+            get("total").textContent =
+                data.toplam_tahmin;
+
+            get("verified").textContent =
+                data.dogrulanan;
+
+            get("pending").textContent =
+                data.bekleyen;
+
+            get("invalid").textContent =
+                data.gecersiz;
+
+            get("model").textContent =
+                data.model || "Bilinmiyor";
+
+            get("connection").textContent =
+                "AKTİF";
+
+            get("connection").style.color =
+                "#22c55e";
+
+            get("update").textContent =
+                "Son rapor: " +
+                date.toLocaleString("tr-TR", {
+                    timeZone: "Europe/Istanbul"
+                }) +
+                " TSİ";
+
+            if (data.dogrulanan === 0) {
+
+                get("warning").textContent =
+                    "Henüz doğrulanmış bağımsız " +
+                    "tahmin bulunmuyor. Yeni fiyat " +
+                    "verileri bekleniyor.";
+
+            } else {
+
+                get("warning").textContent =
+                    data.dogrulanan +
+                    " tahmin doğrulandı. " +
+                    "Model araştırma aşamasındadır. " +
+                    "Canlı alım-satım onayı yoktur.";
+
+            }
+
+        } catch (error) {
+
+            get("connection").textContent =
+                "BAĞLANTI HATASI";
+
+            get("connection").style.color =
+                "#ef4444";
+
+            get("warning").textContent =
+                "Yeni sistem raporu alınamadı. " +
+                "Gösterilen eski değerler güncel " +
+                "olmayabilir.";
+
+            console.warn("V10.8.1:", error);
+
+        } finally {
+
+            loading = false;
+
+        }
+
+    }
+
+    updateAI1081();
+
+    setInterval(updateAI1081, 60000);
+
+    document.addEventListener(
+        "visibilitychange",
+        function () {
+            if (!document.hidden) {
+                updateAI1081();
+            }
+        }
+    );
+
+})();
+</script>
+
+<!-- V10.8.1 PANEL SONU -->
 </body>
 </html>
 
