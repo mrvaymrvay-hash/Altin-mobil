@@ -1203,6 +1203,116 @@ td,th{
 
 })();
 </script>
+<script>
+(()=>{
+ function duzenle993(){
+
+  const yeni=document.getElementById("harem992");
+
+  if(!yeni)return;
+
+  const eski=[...document.querySelectorAll("section")]
+   .find(s=>
+    s!==yeni &&
+    !s.contains(yeni) &&
+    s.textContent.includes(
+     "ARŞİV FİYATLARI — GitHub son kaydı"
+    )
+   );
+
+  if(eski && !eski.closest("details")){
+
+   const kutu=document.createElement("details");
+
+   kutu.style.cssText=
+    "background:#141414;"+
+    "border:1px solid #69532d;"+
+    "border-radius:12px;"+
+    "padding:15px;margin:15px auto;"+
+    "max-width:1172px;";
+
+   const baslik=document.createElement("summary");
+
+   baslik.textContent=
+    "GEÇMİŞ FİYAT ARŞİVİ";
+
+   baslik.style.cssText=
+    "color:#D4AF37;font-weight:bold;"+
+    "cursor:pointer;";
+
+   eski.before(kutu);
+   kutu.append(baslik,eski);
+
+  }
+
+  document.querySelectorAll("#menu990 button")
+   .forEach(b=>{
+    if(b.textContent.trim()==="Fiyatlar"){
+     b.onclick=()=>yeni.scrollIntoView({
+      block:"start"
+     });
+    }
+   });
+
+  const frame=document.getElementById(
+   "haremFrame992"
+  );
+
+  if(!frame)return;
+
+  function fiyatTasarimi(){
+
+   try{
+
+    const doc=frame.contentDocument;
+
+    if(!doc || !doc.head)return;
+
+    if(doc.getElementById("tema993"))return;
+
+    const style=doc.createElement("style");
+
+    style.id="tema993";
+
+    style.textContent=`
+     .alis{
+      color:#70dca1!important;
+      font-weight:bold;
+     }
+     .satis{
+      color:#ff8a89!important;
+      font-weight:bold;
+     }
+    `;
+
+    doc.head.appendChild(style);
+
+    if(frame.contentWindow.urunler){
+     frame.contentWindow.urunler.ALTIN=
+      "Has Altın 24 Ayar";
+    }
+
+   }catch(e){
+    console.log("Gorunum kontrolu:",e);
+   }
+
+  }
+
+  frame.addEventListener("load",fiyatTasarimi);
+  fiyatTasarimi();
+
+ }
+
+ if(document.readyState==="loading"){
+  document.addEventListener(
+   "DOMContentLoaded",duzenle993
+  );
+ }else{
+  duzenle993();
+ }
+
+})();
+</script>
 </body>
 </html>
 
