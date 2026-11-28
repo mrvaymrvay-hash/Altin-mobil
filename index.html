@@ -158,5 +158,113 @@ haremLoad();
 setInterval(haremLoad,60000);
 setInterval(haremDraw,15000);
 </script>
+<script>
+const newsSection=document.createElement('section');
+newsSection.className='card section';
+newsSection.style.marginTop='15px';
+
+newsSection.innerHTML=`
+<h2 style="color:#D4AF37">
+DÜNYA EKONOMİSİ VE JEOPOLİTİK HABERLER
+</h2>
+<div id="newsStatus">Haberler yükleniyor...</div>
+<div id="newsList"></div>
+`;
+
+document.body.appendChild(newsSection);
+
+async function loadNews(){
+  const status=document.getElementById('newsStatus');
+  const list=document.getElementById('newsList');
+
+  try{
+    const response=await fetch(
+      './v93_data/haberler.json?t='+Date.now(),
+      {cache:'no-store'}
+    );
+
+    if(!response.ok)throw new Error('Veri yok');
+
+    const data=await response.json();
+
+    if(!Array.isArray(data.haberler))
+      throw new Error('Geçersiz veri');
+
+    list.replaceChildren();
+
+    const date=new Date(data.guncelleme);
+    const age=Date.now()-date.getTime();
+
+    status.textContent=
+      'Son güncelleme: '+
+      date.toLocaleString('tr-TR',{
+        timeZone:'Europe/Istanbul'
+      })+
+      (age>8*3600000?' | ESKİ VERİ':'')+
+      ' | '+data.haberler.length+' haber';
+
+    for(const h of data.haberler.slice(0,30)){
+      const card=document.createElement('article');
+      card.style.cssText=
+        'background:#151515;padding:14px;'+
+        'border:1px solid #554520;'+
+        'border-radius:10px;margin:10px 0;';
+
+      const fields=[
+        [h.kaynak,'#D4AF37'],
+        [h.baslik,'#ffffff'],
+        [h.kategori,'#cccccc'],
+        ['Olası etki: '+h.olasi_etki,'#E8C77B'],
+        ['Fiyat yönü: BELİRSİZ','#aaaaaa'],
+        [new Date(h.tarih).toLocaleString(
+          'tr-TR',{timeZone:'Europe/Istanbul'}
+        ),'#999999']
+      ];
+
+      for(const [value,color] of fields){
+        const p=document.createElement('div');
+        p.textContent=value||'';
+        p.style.color=color;
+        p.style.marginBottom='8px';
+        card.appendChild(p);
+      }
+
+      try{
+        const url=new URL(h.link);
+        if(url.protocol==='https:'){
+          const a=document.createElement('a');
+          a.href=url.href;
+          a.target='_blank';
+          a.rel='noopener noreferrer';
+          a.textContent='Haberin kaynağını aç';
+          a.style.color='#D4AF37';
+          card.appendChild(a);
+        }
+      }catch(e){}
+
+      list.appendChild(card);
+    }
+
+    if(!data.haberler.length){
+      list.textContent='Yeni haber bulunamadı.';
+    }
+
+    for(const s of data.kaynak_durumu||[]){
+      if(s.durum!=='BASARILI'){
+        status.textContent+=' | '+s.kaynak+
+          ': erişim hatası';
+      }
+    }
+
+  }catch(e){
+    status.textContent=
+      'Haberler güncellenemedi. Önceki veriler eski olabilir.';
+  }
+}
+
+loadNews();
+setInterval(loadNews,60000);
+</script>
 </body>
 </html>
+
