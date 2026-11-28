@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+content="width=device-width, initial-scale=1">
+
+<title>Harem Altın Canlı V9.9.1</title>
+
+<script src="https://cdn.socket.io/4.7.4/socket.io.min.js"></script>
+
+<style>
+*{box-sizing:border-box}
+
+body{
+ background:#080808;
+ color:white;
+ font-family:Arial,sans-serif;
+ margin:0;
+ padding:12px;
+}
+
+header{
+ text-align:center;
+ color:#D4AF37;
+ border-bottom:1px solid #69532d;
+ padding:15px 0;
+}
+
+h1{font-size:23px}
+h2{font-size:17px}
+
+#durum{
+ padding:15px;
+ text-align:center;
+ background:#171717;
+ border-radius:10px;
+ margin:15px 0;
+ color:#eab308;
+}
+
+table{
+ width:100%;
+ border-collapse:collapse;
+ background:#141414;
+}
+
+th{
+ color:#D4AF37;
+ background:#201a10;
+}
+
+td,th{
+ padding:12px 5px;
+ border-bottom:1px solid #443820;
+ text-align:center;
+ font-size:13px;
+}
+
+td{
+ font-variant-numeric:tabular-nums;
+}
+
+.alis{color:#ffffff}
+.satis{color:#D4AF37}
+
+.kaynak{
+ font-size:11px;
+ color:#aaaaaa;
+}
+
+button,a{
+ display:block;
+ color:#D4AF37;
+ background:#171717;
+ border:1px solid #69532d;
+ border-radius:8px;
+ padding:14px;
+ margin:12px 0;
+ width:100%;
+ text-align:center;
+ text-decoration:none;
+ font-size:15px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>BİZİM KUYUMCU 2</h1>
+<h2>YENİBAĞLAR KUYUMCULUK</h2>
+<div>HAREM ALTIN CANLI BAĞLANTI TESTİ</div>
+<p id="saat"></p>
+</header>
+
+<div id="durum">Harem Altın'a bağlanılıyor...</div>
+
+<table>
+<thead>
+<tr>
+<th>ÜRÜN</th>
+<th>ALIŞ</th>
+<th>SATIŞ</th>
+</tr>
+</thead>
+<tbody id="fiyatlar"></tbody>
+</table>
+
+<p id="mesaj" class="kaynak">
+Henüz fiyat mesajı alınmadı.
+</p>
+
+<button onclick="location.reload()">
+BAĞLANTIYI YENİLE
+</button>
+
+<a href="https://canlipiyasalar.haremaltin.com/"
+target="_blank" rel="noopener noreferrer">
+ORİJİNAL HAREM ALTIN EKRANI
+</a>
+
+<a href="./index.html">
+ANA UYGULAMAYA DÖN
+</a>
+
+<script>
+const urunler={
+ ALTIN:"ALTIN (Has adayı)",
+ KULCEALTIN:"Külçe altın",
+ ONS:"Ons altın",
+ USDTRY:"Dolar / TL",
+ EURTRY:"Euro / TL",
+ GUMUSTRY:"Gümüş / TL"
+};
+
+const veriler={};
+let mesajSayisi=0;
+let sonMesaj=0;
+let bagli=false;
+
+const tbody=document.getElementById("fiyatlar");
+const durum=document.getElementById("durum");
+
+function sayi(x){
+
+ if(x===null || x===undefined ||
+    String(x).trim()==="") return NaN;
+
+ x=String(x).trim();
+
+ if(x.includes(",") && x.includes(".")){
+
+  if(x.lastIndexOf(",")>x.lastIndexOf(".")){
+   x=x.replace(/\./g,"").replace(",",".");
+  }else{
+   x=x.replace(/,/g,"");
+  }
+
+ }else{
+  x=x.replace(",",".");
+ }
+
+ return Number(x);
+}
+
+function tarihCoz(x){
+
+ const m=String(x||"").match(
+ /^(\d{2})-(\d{2})-(\d{4}) (\d{2}):(\d{2}):(\d{2})$/
+ );
+
+ if(!m)return NaN;
+
+ const [g,a,y,s,d,sn]=m.slice(1).map(Number);
+
+ const t=Date.UTC(y,a-1,g,s-3,d,sn);
+ const kontrol=new Date(t+10800000);
+
+ if(kontrol.getUTCDate()!==g ||
+    kontrol.getUTCMonth()!==a-1 ||
+    kontrol.getUTCFullYear()!==y ||
+    kontrol.getUTCHours()!==s ||
+    kontrol.getUTCMinutes()!==d ||
+    kontrol.getUTCSeconds()!==sn)return NaN;
+
+ return t;
+}
+
+function format(x,kod){
+
+ const n=["USDTRY","EURTRY"].includes(kod)?4:2;
+
+ return Number.isFinite(x)?
+ x.toLocaleString("tr-TR",{
+ minimumFractionDigits:n,
+ maximumFractionDigits:n
+ }):"—";
+}
+
+function ciz(){
+
+ tbody.replaceChildren();
+
+ for(const [kod,ad] of Object.entries(urunler)){
+
+  const v=veriler[kod];
+  const tr=document.createElement("tr");
+
+  const urun=document.createElement("td");
+  urun.textContent=ad;
+
+  const alis=document.createElement("td");
+  alis.className="alis";
+  alis.textContent=format(v?.alis,kod);
+
+  const satis=document.createElement("td");
+  satis.className="satis";
+  satis.textContent=format(v?.satis,kod);
+
+  const bilgi=document.createElement("div");
+  bilgi.className="kaynak";
+
+  if(v){
+
+   const yas=(Date.now()-v.zaman)/1000;
+
+   const taze=bagli &&
+    Number.isFinite(yas) &&
+    yas>=0 && yas<=120;
+
+   bilgi.textContent=taze?
+    "Taze veri":
+    "Eski / doğrulanmamış";
+
+   bilgi.style.color=taze?
+    "#22c55e":"#eab308";
+
+   const tarih=document.createElement("div");
+   tarih.className="kaynak";
+   tarih.textContent=v.tarih;
+   urun.appendChild(tarih);
+
+  }else{
+   bilgi.textContent="Veri bekleniyor";
+  }
+
+  urun.appendChild(bilgi);
+  tr.append(urun,alis,satis);
+  tbody.appendChild(tr);
+ }
+
+}
+
+function saatGuncelle(){
+
+ document.getElementById("saat").textContent=
+ new Date().toLocaleString("tr-TR",{
+ timeZone:"Europe/Istanbul"
+ });
+
+ if(sonMesaj){
+
+ document.getElementById("mesaj").textContent=
+ "Alınan fiyat mesajı: "+mesajSayisi+
+ " | Son mesaj: "+
+ new Date(sonMesaj).toLocaleString("tr-TR",{
+ timeZone:"Europe/Istanbul"
+ });
+
+ }
+
+ ciz();
+}
+
+ciz();
+saatGuncelle();
+setInterval(saatGuncelle,1000);
+
+if(typeof io!=="function"){
+
+ durum.textContent="Socket.IO yüklenemedi.";
+ durum.style.color="#ef4444";
+
+}else{
+
+ const socket=io(
+ "https://hrmsocketonly.haremaltin.com",
+ {
+  transports:["websocket"],
+  reconnection:true,
+  reconnectionAttempts:5,
+  reconnectionDelay:3000,
+  timeout:15000
+ }
+ );
+
+ socket.on("connect",()=>{
+
+  bagli=true;
+
+  durum.textContent=
+  "BAĞLANTI KURULDU — FİYATLAR BEKLENİYOR";
+
+  durum.style.color="#eab308";
+  ciz();
+
+ });
+
+ socket.on("price_changed",mesaj=>{
+
+  try{
+
+   if(typeof mesaj==="string"){
+    mesaj=JSON.parse(mesaj);
+   }
+
+   const data=mesaj?.data;
+
+   if(!data || typeof data!=="object")return;
+
+   mesajSayisi++;
+   sonMesaj=Date.now();
+
+   for(const kod of Object.keys(urunler)){
+
+    const r=data[kod];
+    if(!r)continue;
+
+    const alis=sayi(r.alis);
+    const satis=sayi(r.satis);
+
+    if(!Number.isFinite(alis) ||
+       !Number.isFinite(satis) ||
+       alis<=0 || satis<alis)continue;
+
+    const tarih=String(
+      r.tarih||r.kayit_tarihi||""
+    );
+
+    const zaman=tarihCoz(tarih);
+
+    if(veriler[kod] &&
+       Number.isFinite(veriler[kod].zaman) &&
+       (!Number.isFinite(zaman) ||
+        zaman<veriler[kod].zaman))continue;
+
+    veriler[kod]={alis,satis,tarih,zaman};
+
+   }
+
+   durum.textContent=
+   "BAĞLANTI AKTİF — FİYAT MESAJI ALINDI";
+
+   durum.style.color="#22c55e";
+   saatGuncelle();
+
+  }catch(e){
+
+   durum.textContent="Fiyat biçimi okunamadı.";
+   durum.style.color="#ef4444";
+
+  }
+
+ });
+
+ socket.on("disconnect",()=>{
+
+  bagli=false;
+  durum.textContent="BAĞLANTI KESİLDİ";
+  durum.style.color="#ef4444";
+  ciz();
+
+ });
+
+ socket.on("connect_error",()=>{
+
+  bagli=false;
+  durum.textContent=
+  "DOĞRUDAN BAĞLANTI KURULAMADI";
+
+  durum.style.color="#ef4444";
+  ciz();
+
+ });
+
+}
+</script>
+</body>
+</html>
