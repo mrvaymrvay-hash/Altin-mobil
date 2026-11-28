@@ -1,7 +1,7 @@
 {
   "surum": "V9.3",
-  "guncelleme": "2026-11-28T07:58:45.171426+00:00",
-  "haber_sayisi": 9,
+  "guncelleme": "2026-11-28T08:32:12.006859+00:00",
+  "haber_sayisi": 29,
   "kaynak_durumu": [
     {
       "kaynak": "FED",
@@ -11,14 +11,42 @@
     {
       "kaynak": "ECB",
       "durum": "BASARILI",
-      "haber_sayisi": 8
+      "haber_sayisi": 9
     },
     {
-      "kaynak": "Birlesmis Milletler",
-      "durum": "ERISIM HATASI"
+      "kaynak": "GOV.UK - FCDO",
+      "durum": "BASARILI",
+      "haber_sayisi": 19
     }
   ],
   "haberler": [
+    {
+      "kaynak": "ECB",
+      "kategori": "Avrupa ekonomisi",
+      "baslik": "Boris Vujčić: Interview with Kurier",
+      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261128~10e11f78f1.en.html",
+      "tarih": "2026-11-28T08:00:00+00:00",
+      "olasi_etki": "Euro ve faiz etkisi incelenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Minister of State for International Development speech at the RSA-UK Bilateral Forum Reception",
+      "link": "https://www.gov.uk/government/speeches/minister-of-state-for-international-development-speech-at-the-rsa-uk-bilateral-forum-reception",
+      "tarih": "2026-11-27T15:34:31+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "UK education support in Syria reaches one million children",
+      "link": "https://www.gov.uk/government/news/uk-education-support-in-syria-reaches-one-million-children",
+      "tarih": "2026-11-27T14:09:00+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
     {
       "kaynak": "ECB",
       "kategori": "Avrupa ekonomisi",
@@ -35,6 +63,51 @@
       "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
       "tarih": "2026-11-27T09:00:00+00:00",
       "olasi_etki": "Euro ve faiz etkisi incelenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "International Day for the Elimination of Violence Against Women and Girls 2026: Joint statement to the OSCE",
+      "link": "https://www.gov.uk/government/speeches/international-day-for-the-elimination-of-violence-against-women-and-girls-2026-joint-statement-to-the-osce",
+      "tarih": "2026-11-26T15:37:48+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "93rd anniversary of the Holodomor: UK statement to the OSCE",
+      "link": "https://www.gov.uk/government/speeches/93rd-anniversary-of-the-holodomor-uk-statement-to-the-osce",
+      "tarih": "2026-11-26T15:33:48+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Foreign Secretary welcomes next British Council Chair",
+      "link": "https://www.gov.uk/government/news/foreign-secretary-welcomes-next-british-council-chair--2",
+      "tarih": "2026-11-26T13:30:46+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Report by the High Commissioner on National Minorities, November 2026: UK statement to the OSCE",
+      "link": "https://www.gov.uk/government/speeches/report-by-the-high-commissioner-on-national-minorities-november-2026-uk-statement-to-the-osce",
+      "tarih": "2026-11-26T13:10:27+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Russia has violated the security architecture it helped create: UK statement to the OSCE",
+      "link": "https://www.gov.uk/government/speeches/russia-has-violated-the-security-architecture-it-helped-create-uk-statement-to-the-osce",
+      "tarih": "2026-11-26T13:09:42+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
       "yon": "BELIRSIZ"
     },
     {
@@ -56,12 +129,48 @@
       "yon": "BELIRSIZ"
     },
     {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "UK Medical teams deliver lifeline healthcare in Gaza",
+      "link": "https://www.gov.uk/government/news/uk-medical-teams-deliver-lifeline-healthcare-in-gaza",
+      "tarih": "2026-11-25T15:17:00+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "NATO is defensive. Russia is the aggressor: UK statement to the OSCE",
+      "link": "https://www.gov.uk/government/speeches/nato-is-defensive-russia-is-the-aggressor-uk-statement-to-the-osce",
+      "tarih": "2026-11-25T13:47:49+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "UK cracks down on online abuse ahead of international summit seeking to end violence against women and girls",
+      "link": "https://www.gov.uk/government/news/uk-cracks-down-on-online-abuse-ahead-of-international-summitseeking-to-end-violence-against-women-and-girls",
+      "tarih": "2026-11-25T10:34:00+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
       "kaynak": "ECB",
       "kategori": "Avrupa ekonomisi",
       "baslik": "Card payments edge past cash in shops; euro area consumers want both",
       "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html",
       "tarih": "2026-11-25T10:00:00+00:00",
       "olasi_etki": "Euro ve faiz etkisi incelenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Technology will not make peace for us, but used well, it can help us to build, protect and support it: UK statement at the UN Security Council",
+      "link": "https://www.gov.uk/government/speeches/technology-will-not-make-peace-for-us-but-used-well-it-can-help-us-to-build-protect-and-support-it-uk-statement-at-the-un-security-council",
+      "tarih": "2026-11-24T19:27:20+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
       "yon": "BELIRSIZ"
     },
     {
@@ -74,12 +183,66 @@
       "yon": "BELIRSIZ"
     },
     {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "UK steps up response to renewed Houthi aggression",
+      "link": "https://www.gov.uk/government/news/uk-steps-up-response-to-renewed-houthi-aggression",
+      "tarih": "2026-11-24T11:13:00+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Statement to the 31st Session of the Conference of the States Parties of the OPCW",
+      "link": "https://www.gov.uk/government/speeches/statement-to-the-31st-session-of-the-conference-of-the-states-parties-of-the-opcw",
+      "tarih": "2026-11-24T11:09:41+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
       "kaynak": "ECB",
       "kategori": "Avrupa ekonomisi",
       "baslik": "Boris Vujčić: Resilience in an age of shocks: lessons from central and eastern Europe",
       "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261124~17928e5456.en.html",
       "tarih": "2026-11-24T11:00:00+00:00",
       "olasi_etki": "Euro ve faiz etkisi incelenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Foreign Secretary Statement to the House of Commons: 23 November 2026",
+      "link": "https://www.gov.uk/government/speeches/foreign-secretary-statement-to-the-house-of-commons-23-november-2026",
+      "tarih": "2026-11-23T22:18:11+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "UK leads global action with major new measures against Myanmar military following landmark genocide judgment",
+      "link": "https://www.gov.uk/government/news/uk-leads-global-action-with-major-new-measures-against-myanmar-military-following-landmark-genocide-judgment",
+      "tarih": "2026-11-23T18:31:15+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Unable to achieve his objectives on the battlefield, President Putin is seeking to weaponise food and energy: UK statement at the UN Security Council",
+      "link": "https://www.gov.uk/government/speeches/unable-to-achieve-his-objectives-on-the-battlefield-president-putin-is-seeking-to-weaponise-food-and-energy-uk-statement-at-the-un-security-council",
+      "tarih": "2026-11-23T17:00:26+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Joint Statement on the International Court of Justice decision on Myanmar",
+      "link": "https://www.gov.uk/government/news/joint-statement-on-the-international-court-of-justice-decision-on-myanmar",
+      "tarih": "2026-11-23T14:43:44+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
       "yon": "BELIRSIZ"
     },
     {
@@ -98,6 +261,24 @@
       "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261123~76b6f57b74.en.html",
       "tarih": "2026-11-23T10:00:00+00:00",
       "olasi_etki": "Euro ve faiz etkisi incelenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "UK statement on Ukraine - IAEA Board of Governors November 2026",
+      "link": "https://www.gov.uk/government/speeches/uk-statement-on-ukraine-iaea-board-of-governors-november-2026",
+      "tarih": "2026-11-23T09:49:56+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "UK steps up security support for British Overseas Territories",
+      "link": "https://www.gov.uk/government/news/uk-steps-up-security-support-for-british-overseas-territories",
+      "tarih": "2026-11-23T09:04:27+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
       "yon": "BELIRSIZ"
     }
   ]
