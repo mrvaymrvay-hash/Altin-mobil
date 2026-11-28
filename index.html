@@ -1043,8 +1043,169 @@ td,th{
   }
 })();
 </script>
+<style>
+#harem992{
+ background:#141414;
+ border:1px solid #69532d;
+ border-radius:12px;
+ padding:12px;
+ margin:16px 0;
+}
+
+#harem992 iframe{
+ display:block;
+ width:100%;
+ min-height:420px;
+ border:0;
+ background:#080808;
+ border-radius:8px;
+}
+
+#harem992 h2{
+ color:#D4AF37;
+ text-align:center;
+}
+</style>
+
+<script>
+(()=>{
+ function baslat992(){
+
+  if(document.getElementById("harem992"))return;
+
+  const section=document.createElement("section");
+  section.id="harem992";
+
+  section.innerHTML=`
+   <h2>HAREM ALTIN — DOĞRUDAN FİYATLAR</h2>
+   <p style="color:#D4AF37;text-align:center">
+    ALTIN = HAS ALTIN 24 AYAR
+   </p>
+   <iframe
+    id="haremFrame992"
+    title="Harem Altın doğrudan fiyat akışı"
+    src="./harem_canli.html">
+   </iframe>
+   <p style="color:#aaa;font-size:12px">
+    Kaynak fiyatının güncelliği kontrol edilir.
+    Bağlantının aktif olması fiyatın taze
+    olduğu anlamına gelmez.
+   </p>
+   <button id="yenile992" type="button">
+    Harem fiyat bağlantısını yenile
+   </button>
+  `;
+
+  const main=document.querySelector("main");
+
+  document.querySelectorAll("section")
+  .forEach(s=>{
+
+   const h=s.querySelector("h2");
+
+   if(h && /harem/i.test(h.textContent)){
+
+    const bilgi=document.createElement("p");
+    bilgi.style.color="#eab308";
+    bilgi.textContent=
+     "ARŞİV FİYATLARI — GitHub son kaydı";
+
+    h.after(bilgi);
+
+   }
+
+  });
+
+  if(main){
+
+   const hedef=main.querySelector("h1");
+
+   if(hedef){
+    hedef.before(section);
+   }else{
+    main.appendChild(section);
+   }
+
+  }else{
+   document.body.prepend(section);
+  }
+
+  const frame=document.getElementById(
+   "haremFrame992"
+  );
+
+  frame.addEventListener("load",()=>{
+
+   try{
+
+    const doc=frame.contentDocument;
+
+    const css=doc.createElement("style");
+
+    css.textContent=`
+     header,button,a{display:none!important}
+     body{padding:4px}
+     table{table-layout:fixed;width:100%}
+     td,th{
+      overflow-wrap:anywhere;
+      font-size:clamp(11px,3vw,16px)
+     }
+     #fiyatlar tr:nth-child(2){
+      display:none
+     }
+    `;
+
+    doc.head.appendChild(css);
+
+    function boyut(){
+
+     frame.style.height=
+      Math.max(420,doc.body.scrollHeight+12)
+      +"px";
+
+    }
+
+    boyut();
+
+    if(frame.contentWindow.ResizeObserver){
+
+     const observer=
+      new frame.contentWindow.ResizeObserver(
+       boyut
+      );
+
+     observer.observe(doc.body);
+
+    }
+
+   }catch(e){
+    frame.style.height="750px";
+   }
+
+  });
+
+  document.getElementById("yenile992")
+   .onclick=()=>{
+
+    frame.src="./harem_canli.html?t="+Date.now();
+
+   };
+
+ }
+
+ if(document.readyState==="loading"){
+  document.addEventListener(
+   "DOMContentLoaded",baslat992
+  );
+ }else{
+  baslat992();
+ }
+
+})();
+</script>
 </body>
 </html>
+
 
 
 
