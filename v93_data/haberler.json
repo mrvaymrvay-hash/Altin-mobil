@@ -1,7 +1,7 @@
 {
   "surum": "V9.3",
-  "guncelleme": "2026-11-28T08:32:12.006859+00:00",
-  "haber_sayisi": 29,
+  "guncelleme": "2026-11-28T13:36:28.586866+00:00",
+  "haber_sayisi": 30,
   "kaynak_durumu": [
     {
       "kaynak": "FED",
@@ -16,10 +16,19 @@
     {
       "kaynak": "GOV.UK - FCDO",
       "durum": "BASARILI",
-      "haber_sayisi": 19
+      "haber_sayisi": 20
     }
   ],
   "haberler": [
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Joint statement on the Falkland Islands from the Foreign Secretary and Attorney General",
+      "link": "https://www.gov.uk/government/news/joint-statement-on-the-falkland-islands-from-the-foreign-secretary-and-attorney-general",
+      "tarih": "2026-11-28T12:02:32+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
     {
       "kaynak": "ECB",
       "kategori": "Avrupa ekonomisi",
