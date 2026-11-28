@@ -501,7 +501,189 @@ setInterval(loadNews,60000);
   setInterval(draw,15000);
 })();
 </script>
+<script>
+(()=>{
+  const section=document.createElement('section');
+  section.className='card section';
+  section.style.marginTop='15px';
+
+  section.innerHTML=`
+    <h2 style="color:#D4AF37">
+      GELİŞMİŞ YAPAY ZEKÂ PERFORMANSI
+    </h2>
+    <div id="aiStatus983">Yükleniyor...</div>
+    <div id="aiSummary983"></div>
+    <div id="aiList983"></div>
+  `;
+
+  document.body.appendChild(section);
+
+  const fmt=(v,d=2)=>
+    v!==null &&
+    v!==undefined &&
+    String(v).trim()!=='' &&
+    Number.isFinite(Number(v))
+    ?Number(v).toLocaleString('tr-TR',{
+      minimumFractionDigits:d,
+      maximumFractionDigits:d
+    }):'—';
+
+  function satir(parent,metin,renk){
+    const p=document.createElement('div');
+    p.textContent=metin;
+    p.style.color=renk;
+    p.style.marginBottom='8px';
+    parent.appendChild(p);
+  }
+
+  async function loadAI(){
+    const status=document.getElementById('aiStatus983');
+    const summary=document.getElementById('aiSummary983');
+    const list=document.getElementById('aiList983');
+
+    try{
+      const response=await fetch(
+        './ai_performans_v983.json?t='+Date.now(),
+        {cache:'no-store'}
+      );
+
+      if(!response.ok)
+        throw new Error('Veri bulunamadi');
+
+      const data=await response.json();
+
+      if(!Array.isArray(data.performans))
+        throw new Error('Gecersiz veri');
+
+      summary.replaceChildren();
+      list.replaceChildren();
+
+      status.textContent=
+        'GEÇMİŞ TEST SONUÇLARI — CANLI ONAY YOK';
+
+      status.style.color='#eab308';
+
+      satir(summary,
+        'Model sürümü: '+data.surum,
+        '#D4AF37');
+
+      satir(summary,
+        'Veri kaynağı: '+data.kaynak,
+        '#cccccc');
+
+      satir(summary,
+        'Geçmiş veri: '+fmt(data.gecmis_veri,0),
+        '#ffffff');
+
+      satir(summary,
+        'Teknik özellik: '+data.teknik_ozellik,
+        '#ffffff');
+
+      for(const r of data.performans){
+
+        const m=Number(r['Sure dakika']);
+
+        const ad=m<60?
+          m+' DAKİKA':
+          m/60+' SAAT';
+
+        const card=document.createElement('article');
+
+        card.style.cssText=
+          'background:#151515;'+
+          'border:1px solid #554520;'+
+          'padding:14px;border-radius:10px;'+
+          'margin:12px 0;';
+
+        const title=document.createElement('h3');
+        title.textContent=ad;
+        title.style.color='#D4AF37';
+        card.appendChild(title);
+
+        satir(card,
+          'Fiyat modeli: '+r['Fiyat modeli'],
+          '#ffffff');
+
+        satir(card,
+          'Yön modeli: '+r['Yon modeli'],
+          '#ffffff');
+
+        satir(card,
+          'Ortalama hata: '+fmt(r['Ayri MAE'])+' USD',
+          '#D4AF37');
+
+        satir(card,
+          'Referans hata: '+
+          fmt(r['Ayri Referans MAE'])+' USD',
+          '#cccccc');
+
+        satir(card,
+          'Model iyileşmesi: %'+
+          fmt(r['Ayri Gelisim %']),
+          Number(r['Ayri Gelisim %'])>0?
+          '#22c55e':'#aaaaaa');
+
+        satir(card,
+          'Yön doğruluğu: '+
+          (r['Ayri Yon %']==null?
+          'Model seçilmedi':
+          '%'+fmt(r['Ayri Yon %'])),
+          '#D4AF37');
+
+        satir(card,
+          '5 USD hata sınırı başarısı: %'+
+          fmt(r['Ayri 5 USD %']),
+          '#ffffff');
+
+        satir(card,
+          '8 USD hata sınırı başarısı: %'+
+          fmt(r['Ayri 8 USD %']),
+          '#ffffff');
+
+        satir(card,
+          '%80 geçmiş hata aralığı: ±'+
+          fmt(r['80 aralik USD'])+' USD',
+          '#cccccc');
+
+        satir(card,
+          '%95 geçmiş hata aralığı: ±'+
+          fmt(r['95 aralik USD'])+' USD',
+          '#cccccc');
+
+        satir(card,
+          'Toplam test: '+fmt(r['Test kaydi'],0),
+          '#aaaaaa');
+
+        satir(card,
+          'Örtüşmeyen test: '+
+          fmt(r['Ortusmeyen test'],0),
+          '#aaaaaa');
+
+        if(Number(r['Ortusmeyen test'])<100){
+          satir(card,
+            'UYARI: Bağımsız test sayısı sınırlı.',
+            '#eab308');
+        }
+
+        satir(card,
+          'Canlı piyasa doğrulaması bekleniyor.',
+          '#eab308');
+
+        list.appendChild(card);
+      }
+
+    }catch(e){
+      status.textContent=
+        'Yapay zekâ performans verisi okunamadı.';
+      status.style.color='#ef4444';
+    }
+  }
+
+  loadAI();
+})();
+</script>
 </body>
 </html>
+
 
 
