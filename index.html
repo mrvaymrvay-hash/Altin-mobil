@@ -682,8 +682,370 @@ setInterval(loadNews,60000);
   loadAI();
 })();
 </script>
+<style id="tema990">
+:root{
+  --bg:#080808;
+  --panel:#141414;
+  --gold:#D4AF37;
+  --line:#443820;
+  --muted:#bcbcbc;
+  color-scheme:dark;
+}
+
+html{
+  scroll-behavior:smooth;
+  scroll-padding-top:95px;
+}
+
+*{
+  box-sizing:border-box;
+}
+
+body{
+  margin:0;
+  background:#080808;
+  color:#f4f4f4;
+  font-family:Arial,sans-serif;
+  font-variant-numeric:tabular-nums;
+}
+
+main{
+  width:100%;
+  max-width:1200px;
+  margin:auto;
+  padding:14px;
+}
+
+body > section{
+  width:calc(100% - 28px);
+  max-width:1172px;
+  margin:16px auto !important;
+}
+
+header{
+  padding:22px 10px;
+  text-align:center;
+  justify-content:center;
+  flex-direction:column;
+  border-bottom:1px solid #69532d;
+}
+
+.brand{
+  font-size:clamp(22px,5vw,32px);
+  font-weight:900;
+  color:#D4AF37;
+}
+
+.subbrand{
+  color:#D4AF37;
+  font-size:clamp(13px,3vw,18px);
+  font-weight:bold;
+  margin-top:7px;
+}
+
+#clock{
+  color:#D4AF37;
+  font-size:14px;
+  margin-top:8px;
+}
+
+#menu990{
+  position:sticky;
+  top:0;
+  z-index:900;
+  display:flex;
+  gap:7px;
+  overflow-x:auto;
+  padding:12px;
+  background:#080808;
+  border-bottom:1px solid #69532d;
+  scrollbar-width:thin;
+}
+
+#menu990 button{
+  flex-shrink:0;
+  white-space:nowrap;
+  color:#D4AF37;
+  border:1px solid #69532d;
+  background:#15130e;
+  padding:12px 15px;
+  border-radius:8px;
+  font-size:13px;
+  font-weight:bold;
+  min-height:44px;
+}
+
+#menu990 button:hover{
+  background:#302616;
+}
+
+#menu990 button:focus-visible{
+  outline:2px solid #D4AF37;
+}
+
+h1,h2,h3{
+  color:#D4AF37;
+  overflow-wrap:anywhere;
+}
+
+.card{
+  background:#141414;
+  border:1px solid #443820;
+  border-radius:12px;
+  padding:16px;
+  box-shadow:0 4px 14px #0005;
+  min-width:0;
+}
+
+.price{
+  font-size:clamp(18px,5vw,32px);
+  font-weight:800;
+  overflow-wrap:anywhere;
+  font-variant-numeric:tabular-nums;
+}
+
+.grid{
+  gap:12px;
+}
+
+img,canvas,svg{
+  max-width:100%;
+}
+
+.table-wrap990{
+  max-width:100%;
+  overflow-x:auto;
+}
+
+table{
+  width:100%;
+  border-collapse:collapse;
+  font-size:14px;
+}
+
+th{
+  color:#D4AF37;
+  background:#201a10;
+}
+
+td,th{
+  padding:10px 8px;
+  border-bottom:1px solid #302719;
+}
+
+#aiList983{
+  display:grid;
+  grid-template-columns:
+    repeat(auto-fit,minmax(min(100%,280px),1fr));
+  gap:12px;
+}
+
+#aiList983 article{
+  margin:0 !important;
+  min-width:0;
+}
+
+#version990{
+  text-align:center;
+  color:#D4AF37;
+  padding:24px 12px;
+  font-size:12px;
+}
+
+@media(max-width:600px){
+
+  main{
+    padding:10px;
+  }
+
+  .grid{
+    grid-template-columns:1fr;
+  }
+
+  .card{
+    padding:12px;
+  }
+
+  .price{
+    font-size:clamp(17px,5vw,24px);
+  }
+
+  body > section{
+    width:calc(100% - 20px);
+  }
+
+  h2{
+    font-size:18px;
+  }
+
+  td,th{
+    padding:8px 6px;
+    font-size:12px;
+  }
+}
+
+@media(prefers-reduced-motion:reduce){
+  html{
+    scroll-behavior:auto;
+  }
+}
+</style>
+
+<script>
+(()=>{
+  function baslat990(){
+
+    if(document.getElementById('menu990')){
+      return;
+    }
+
+    const header=document.querySelector('header');
+
+    if(header){
+      const logo=document.createElement('div');
+      logo.textContent='◇';
+      logo.style.cssText=
+        'font-size:48px;color:#D4AF37;'+
+        'line-height:1;text-align:center;';
+
+      header.prepend(logo);
+
+      const alt=document.createElement('div');
+
+      alt.textContent=
+        'ALTIN VE FİNANS TAKİP SİSTEMİ';
+
+      alt.style.cssText=
+        'color:#D4AF37;font-size:12px;'+
+        'letter-spacing:1px;';
+
+      header.appendChild(alt);
+    }
+
+    const menu=document.createElement('nav');
+    menu.id='menu990';
+    menu.setAttribute('aria-label','Ana menü');
+
+    function dugme(ad,fonksiyon){
+      const b=document.createElement('button');
+      b.type='button';
+      b.textContent=ad;
+      b.onclick=fonksiyon;
+      menu.appendChild(b);
+    }
+
+    function bul(kelimeler){
+      const basliklar=[
+        ...document.querySelectorAll('h1,h2,h3')
+      ];
+
+      const h=basliklar.find(x=>{
+        const t=x.textContent
+          .toLocaleLowerCase('tr-TR');
+
+        return kelimeler.some(k=>t.includes(k));
+      });
+
+      return h?(h.closest('section')||h):null;
+    }
+
+    function git(hedef){
+      if(hedef){
+        hedef.scrollIntoView({block:'start'});
+      }
+    }
+
+    dugme('Ana ekran',()=>{
+      window.scrollTo({top:0});
+    });
+
+    const bolumler=[
+      ['Fiyatlar',()=>bul([
+        'harem','canlı fiyat','canli fiyat'
+      ])],
+      ['Günlük tahmin',()=>
+        document.getElementById('cards')],
+      ['Kısa vade',()=>bul([
+        'kısa vadeli','kısa vade','kisa vadeli'
+      ])],
+      ['Haberler',()=>bul([
+        'haberler','jeopolitik'
+      ])],
+      ['Yapay zekâ',()=>
+        document.getElementById('aiStatus983')
+        ?.closest('section')],
+      ['Sistem durumu',()=>
+        document.getElementById('stats')
+        ?.closest('section')]
+    ];
+
+    for(const [ad,hedef] of bolumler){
+      if(hedef()){
+        dugme(ad,()=>git(hedef()));
+      }
+    }
+
+    dugme('Yenile',()=>{
+      location.reload();
+    });
+
+    if(header){
+      header.after(menu);
+    }else{
+      document.body.prepend(menu);
+    }
+
+    function tablolariDuzenle(){
+      document.querySelectorAll('table')
+        .forEach(table=>{
+
+          if(table.parentElement
+            .classList.contains('table-wrap990')){
+            return;
+          }
+
+          const wrap=document.createElement('div');
+          wrap.className='table-wrap990';
+
+          table.before(wrap);
+          wrap.appendChild(table);
+        });
+    }
+
+    tablolariDuzenle();
+
+    const observer=new MutationObserver(
+      tablolariDuzenle
+    );
+
+    observer.observe(document.body,{
+      childList:true,
+      subtree:true
+    });
+
+    const version=document.createElement('div');
+    version.id='version990';
+
+    version.textContent=
+      'V9.9 | BİZİM KUYUMCU 2 & '+
+      'YENİBAĞLAR KUYUMCULUK';
+
+    document.body.appendChild(version);
+    document.title='Altın ve Finans | V9.9';
+  }
+
+  if(document.readyState==='loading'){
+    document.addEventListener(
+      'DOMContentLoaded',baslat990
+    );
+  }else{
+    baslat990();
+  }
+})();
+</script>
 </body>
 </html>
+
 
 
 
