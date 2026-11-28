@@ -33,4 +33,130 @@ async function fetchData(path,asJson=false){const res=await fetch(path+'?t='+Dat
 let busy=false;async function load(){if(busy)return;busy=true;const b=document.getElementById('refresh'),state=document.getElementById('state');b.disabled=true;state.textContent='Veriler yükleniyor';try{const results=await Promise.allSettled([fetchData('v81_data/tahmin_sonuclari_v81.csv'),fetchData('v81_data/secilen_modeller_v81.csv'),fetchData('v81_data/model_durum_v81.json',true)]);const get=(i,f)=>results[i].status==='fulfilled'?results[i].value:f;const f=get(0,[]);draw(f,get(1,[]));drawStats(get(2,{}));const valid=products.every(([k])=>f.some(x=>x.Urun===k&&Number.isFinite(num(x.Son_fiyat))&&Number.isFinite(num(x.Tahmini_fiyat))));state.textContent=valid?(results.every(x=>x.status==='fulfilled')?'Son yayımlanan veriler yüklendi':'Tahminler yüklendi · diğer veriler eksik'):'Tahmin verisi eksik';}catch(e){draw();drawStats();state.textContent='Veri okunamadı · tekrar dene'}finally{busy=false;b.disabled=false}}
 function clock(){document.getElementById('clock').textContent=new Intl.DateTimeFormat('tr-TR',{timeZone:'Europe/Istanbul',dateStyle:'short',timeStyle:'medium'}).format(new Date())+' · TSİ'}
 draw();drawStats();clock();setInterval(clock,1000);document.getElementById('refresh').addEventListener('click',load);load();setInterval(load,300000);
-</script></body></html>
+</script>
+<script>
+const haremSection = el('section','card section');
+haremSection.append(el('h2','','HAREM ALTIN FİYATLARI'));
+
+const haremStatus = el('div','note','Fiyatlar yükleniyor...');
+const haremGrid = el('div','grid');
+
+haremSection.append(haremStatus,haremGrid);
+document.getElementById('cards').before(haremSection);
+
+const haremProducts = [
+  ['ONS','Ons Altın',2],
+  ['ALTIN','Has Altın 24 Ayar',2],
+  ['USDTRY','Dolar / TL',4],
+  ['EURTRY','Euro / TL',4],
+  ['GUMUSTRY','Gümüş Gram / TL',2]
+];
+
+let haremRows = [];
+let haremError = false;
+let haremBusy = false;
+
+function haremDraw() {
+  haremGrid.replaceChildren();
+
+  const now = Date.now();
+
+  for (const [code,name,digits] of haremProducts) {
+    const r = haremRows.find(x=>x.kod===code);
+    const card = el('article','card');
+
+    card.append(el('h2','',name));
+
+    const valid = r &&
+      num(r.alis)>0 &&
+      num(r.satis)>0;
+
+    const pg = el('div','pricegrid');
+
+    pg.append(
+      block('Alış',valid?fmt(r.alis,digits):'—','up'),
+      block('Satış',valid?fmt(r.satis,digits):'—','down')
+    );
+
+    card.append(pg);
+
+    const source = Date.parse(r?.kaynak_utc);
+    const received = Date.parse(r?.alinma_utc);
+    const age = (now-source)/1000;
+
+    const timeValid =
+      Number.isFinite(source) &&
+      Number.isFinite(received) &&
+      source<=received &&
+      received<=now;
+
+    const fresh = valid &&
+      timeValid &&
+      age<=120 &&
+      !haremError;
+
+    card.append(el(
+      'strong',
+      fresh?'up':'down',
+      !valid?'VERİ YOK':
+      fresh?'TAZE FİYAT':'ESKİ / DOĞRULANMAMIŞ'
+    ));
+
+    card.append(el(
+      'div','muted',
+      timeValid?
+      'Kaynak: '+new Date(source).toLocaleString(
+        'tr-TR',{timeZone:'Europe/Istanbul'}
+      ):'Kaynak zamanı bilinmiyor'
+    ));
+
+    if(timeValid){
+      card.append(el(
+        'div','muted',
+        'Veri yaşı: '+Math.floor(age/60)+' dakika'
+      ));
+    }
+
+    haremGrid.append(card);
+  }
+}
+
+async function haremLoad(){
+  if(haremBusy)return;
+  haremBusy=true;
+
+  try{
+    const data=await fetchData(
+      'v92_data/harem_fiyatlar.json',true
+    );
+
+    if(!Array.isArray(data)||!data.length){
+      throw new Error('Veri yok');
+    }
+
+    haremRows=data;
+    haremError=false;
+
+    haremStatus.textContent=
+      'Harem Altın • Son aktarılan fiyatlar';
+
+  }catch(e){
+    haremError=true;
+    haremStatus.textContent=
+      'Harem verileri güncellenemedi.';
+  }finally{
+    haremBusy=false;
+    haremDraw();
+  }
+}
+
+document.getElementById('refresh')
+  .addEventListener('click',haremLoad);
+
+haremDraw();
+haremLoad();
+setInterval(haremLoad,60000);
+setInterval(haremDraw,15000);
+</script>
+</body>
+</html>
