@@ -265,6 +265,243 @@ async function loadNews(){
 loadNews();
 setInterval(loadNews,60000);
 </script>
+<script>
+(()=>{
+  const section=document.createElement('section');
+  section.className='card section';
+  section.style.marginTop='15px';
+
+  section.innerHTML=`
+    <h2 style="color:#D4AF37">
+      ONS ALTIN KISA VADELİ TAHMİNLER
+    </h2>
+    <div id="shortStatus">Yükleniyor...</div>
+    <div id="shortList"></div>
+
+    <h2 style="color:#D4AF37;margin-top:25px">
+      TAHMİN BAŞARI VE DOĞRULAMA RAPORU
+    </h2>
+    <div id="performanceList"></div>
+  `;
+
+  document.body.appendChild(section);
+
+  const sureler=[
+    5,15,30,60,120,180,
+    240,360,480,720,1440
+  ];
+
+  let veri=null;
+  let hata=false;
+  let busy=false;
+
+  const sayi=v=>
+    v!==null && v!==undefined &&
+    String(v).trim()!=='' &&
+    Number.isFinite(Number(v));
+
+  const fmt=(v,d=2)=>sayi(v)?
+    Number(v).toLocaleString('tr-TR',{
+      minimumFractionDigits:d,
+      maximumFractionDigits:d
+    }):'—';
+
+  const sure=m=>m<60?
+    m+' dakika':m/60+' saat';
+
+  function kutu(parent,baslik,satirlar){
+    const card=document.createElement('article');
+    card.style.cssText=
+      'background:#151515;padding:14px;'+
+      'border:1px solid #554520;'+
+      'border-radius:10px;margin:10px 0;';
+
+    const title=document.createElement('h3');
+    title.style.color='#D4AF37';
+    title.textContent=baslik;
+    card.appendChild(title);
+
+    for(const [metin,renk] of satirlar){
+      const p=document.createElement('div');
+      p.textContent=metin;
+      p.style.color=renk;
+      p.style.marginBottom='7px';
+      card.appendChild(p);
+    }
+
+    parent.appendChild(card);
+  }
+
+  function draw(){
+    const status=document.getElementById('shortStatus');
+    const list=document.getElementById('shortList');
+    const perf=document.getElementById('performanceList');
+
+    list.replaceChildren();
+    perf.replaceChildren();
+
+    if(!veri){
+      status.textContent=hata?
+        'Tahmin verilerine erişilemedi.':
+        'Tahmin verileri bekleniyor.';
+      return;
+    }
+
+    const now=Date.now();
+
+    const time=Date.parse(
+      String(veri.hesaplama_utc||'')
+      .replace(' ','T')
+    );
+
+    const age=now-time;
+
+    const fresh=
+      veri.hesaplama_aninda_taze===true &&
+      Number.isFinite(time) &&
+      age>=0 &&
+      age<=120000 &&
+      !hata;
+
+    status.textContent=
+      (fresh?'Son hesaplama güncel':
+        'ESKİ VERİ / GÜNCEL TAHMİN YOK')+
+      ' | Deneysel referans model'+
+      (Number.isFinite(time)?
+        ' | '+new Date(time).toLocaleString(
+          'tr-TR',{timeZone:'Europe/Istanbul'}
+        ):' | Tarih bilinmiyor')+
+      (hata?' | Bağlantı hatası':'');
+
+    status.style.color=fresh?
+      '#22c55e':'#ef4444';
+
+    for(const m of sureler){
+      const r=(veri.tahminler||[]).find(
+        x=>Number(x.sure_dakika)===m
+      );
+
+      const valid=fresh && r && sayi(r.tahmin);
+
+      let yon='Bekleniyor';
+      let renk='#aaaaaa';
+
+      if(valid && sayi(r.son_fiyat)){
+        const fark=Number(r.tahmin)-
+          Number(r.son_fiyat);
+
+        if(fark>0){
+          yon='YÜKSELİŞ';
+          renk='#22c55e';
+        }else if(fark<0){
+          yon='DÜŞÜŞ';
+          renk='#ef4444';
+        }else{
+          yon='DEĞİŞİM YOK';
+        }
+      }
+
+      kutu(list,sure(m),[
+        ['Son kayıtlı ons: $'+
+          fmt(r?.son_fiyat),'#ffffff'],
+
+        ['Güncel tahmin: '+
+          (valid?'$'+fmt(r.tahmin):'—'),
+          '#D4AF37'],
+
+        ['Yön: '+yon,renk],
+
+        ['%80 tahmin aralığı: '+
+          (valid?fmt(r.alt80)+' – '+
+          fmt(r.ust80):'—'),'#cccccc'],
+
+        ['%95 tahmin aralığı: '+
+          (valid?fmt(r.alt95)+' – '+
+          fmt(r.ust95):'—'),'#cccccc'],
+
+        ['Model: '+(r?.model||'Referans'),
+          '#aaaaaa'],
+
+        [fresh?(r?.durum||'Veri bekleniyor'):
+          'Taze veri bekleniyor','#aaaaaa']
+      ]);
+
+      const p=(veri.performans||[]).find(
+        x=>Number(x['Sure dakika'])===m
+      );
+
+      const n=Number(p?.['Dogrulanan']||0);
+      const measured=n>0;
+
+      kutu(perf,sure(m),[
+        ['Toplam tahmin: '+
+          fmt(p?.['Toplam tahmin'],0),'#ffffff'],
+
+        ['Doğrulanan: '+
+          fmt(p?.['Dogrulanan'],0),'#22c55e'],
+
+        ['Bekleyen: '+
+          fmt(p?.['Bekleyen'],0),'#D4AF37'],
+
+        ['Ortalama hata: '+
+          (measured?
+          fmt(p['Ortalama hata USD'])+' USD':
+          'Ölçüm bekleniyor'),'#ffffff'],
+
+        ['Hedef başarı oranı: '+
+          (measured &&
+          sayi(p['Hedef basari yuzde'])?
+          '%'+fmt(p['Hedef basari yuzde']):
+          '—'),'#D4AF37'],
+
+        ['%95 aralık kapsaması: '+
+          (measured &&
+          sayi(p['95 aralik kapsama'])?
+          '%'+fmt(p['95 aralik kapsama']):
+          '—'),'#cccccc'],
+
+        [measured?
+          'Gerçekleşen fiyatlarla ölçüm':
+          'Henüz doğrulanmış tahmin yok',
+          '#aaaaaa']
+      ]);
+    }
+  }
+
+  async function load(){
+    if(busy)return;
+    busy=true;
+
+    try{
+      const response=await fetch(
+        './v94_data/kisa_vadeli_tahminler.json?t='+
+        Date.now(),{cache:'no-store'}
+      );
+
+      if(!response.ok)throw new Error('Veri yok');
+
+      const data=await response.json();
+
+      if(!Array.isArray(data.tahminler))
+        throw new Error('Geçersiz veri');
+
+      veri=data;
+      hata=false;
+
+    }catch(e){
+      hata=true;
+    }finally{
+      busy=false;
+      draw();
+    }
+  }
+
+  load();
+  setInterval(load,60000);
+  setInterval(draw,15000);
+})();
+</script>
 </body>
 </html>
+
 
