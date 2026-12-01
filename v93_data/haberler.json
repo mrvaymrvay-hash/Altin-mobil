@@ -1,7 +1,7 @@
 {
   "surum": "V9.3",
-  "guncelleme": "2026-12-01T02:35:42.042207+00:00",
-  "haber_sayisi": 28,
+  "guncelleme": "2026-12-01T09:03:00.660681+00:00",
+  "haber_sayisi": 29,
   "kaynak_durumu": [
     {
       "kaynak": "FED",
@@ -11,7 +11,7 @@
     {
       "kaynak": "ECB",
       "durum": "BASARILI",
-      "haber_sayisi": 9
+      "haber_sayisi": 10
     },
     {
       "kaynak": "GOV.UK - FCDO",
@@ -20,6 +20,15 @@
     }
   ],
   "haberler": [
+    {
+      "kaynak": "ECB",
+      "kategori": "Avrupa ekonomisi",
+      "baslik": "Piero Cipollone: Interview with The Banker",
+      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
+      "tarih": "2026-12-01T08:00:00+00:00",
+      "olasi_etki": "Euro ve faiz etkisi incelenmeli",
+      "yon": "BELIRSIZ"
+    },
     {
       "kaynak": "GOV.UK - FCDO",
       "kategori": "Jeopolitik risk",
