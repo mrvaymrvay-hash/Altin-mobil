@@ -1,7 +1,7 @@
 {
   "surum": "V9.3",
-  "guncelleme": "2026-12-01T09:03:00.660681+00:00",
-  "haber_sayisi": 29,
+  "guncelleme": "2026-12-01T14:39:55.653345+00:00",
+  "haber_sayisi": 26,
   "kaynak_durumu": [
     {
       "kaynak": "FED",
@@ -11,12 +11,12 @@
     {
       "kaynak": "ECB",
       "durum": "BASARILI",
-      "haber_sayisi": 10
+      "haber_sayisi": 9
     },
     {
       "kaynak": "GOV.UK - FCDO",
       "durum": "BASARILI",
-      "haber_sayisi": 18
+      "haber_sayisi": 16
     }
   ],
   "haberler": [
@@ -252,33 +252,6 @@
       "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
       "tarih": "2026-11-24T19:00:00+00:00",
       "olasi_etki": "Faiz ve dolar etkisi incelenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "UK steps up response to renewed Houthi aggression",
-      "link": "https://www.gov.uk/government/news/uk-steps-up-response-to-renewed-houthi-aggression",
-      "tarih": "2026-11-24T11:13:00+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "Statement to the 31st Session of the Conference of the States Parties of the OPCW",
-      "link": "https://www.gov.uk/government/speeches/statement-to-the-31st-session-of-the-conference-of-the-states-parties-of-the-opcw",
-      "tarih": "2026-11-24T11:09:41+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "ECB",
-      "kategori": "Avrupa ekonomisi",
-      "baslik": "Boris Vujčić: Resilience in an age of shocks: lessons from central and eastern Europe",
-      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261124~17928e5456.en.html",
-      "tarih": "2026-11-24T11:00:00+00:00",
-      "olasi_etki": "Euro ve faiz etkisi incelenmeli",
       "yon": "BELIRSIZ"
     }
   ]
