@@ -1,6 +1,6 @@
 {
   "surum": "V9.3",
-  "guncelleme": "2026-11-30T19:37:42.168020+00:00",
+  "guncelleme": "2026-12-01T02:35:42.042207+00:00",
   "haber_sayisi": 28,
   "kaynak_durumu": [
     {
@@ -23,6 +23,15 @@
     {
       "kaynak": "GOV.UK - FCDO",
       "kategori": "Jeopolitik risk",
+      "baslik": "This resolution provides a powerful package of measures to support Somalia and the wider region in their fight against Al-Shabaab: UK Explanation of Vote at the UN Security Council",
+      "link": "https://www.gov.uk/government/speeches/this-resolution-provides-a-powerful-package-of-measures-to-support-somalia-and-the-wider-region-in-their-fight-against-al-shabaab-uk-explanation-of-vo",
+      "tarih": "2026-11-30T21:41:49+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
       "baslik": "The United Kingdom remains steadfast in our commitment to a two-state solution, and to full implementation of Resolution 2803 as a pathway towards that goal: UK statement at the UN Security Council",
       "link": "https://www.gov.uk/government/speeches/the-united-kingdom-remains-steadfast-in-our-commitment-to-a-two-state-solution-and-to-full-implementation-of-resolution-2803-as-a-pathway-towards-that",
       "tarih": "2026-11-30T18:11:21+00:00",
@@ -34,7 +43,7 @@
       "kategori": "Jeopolitik risk",
       "baslik": "Joint statement on the need to hold elections in Palestine",
       "link": "https://www.gov.uk/government/news/joint-statement-on-the-need-to-hold-elections-in-palestine",
-      "tarih": "2026-11-30T17:33:38+00:00",
+      "tarih": "2026-11-30T17:33:00+00:00",
       "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
       "yon": "BELIRSIZ"
     },
@@ -261,15 +270,6 @@
       "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261124~17928e5456.en.html",
       "tarih": "2026-11-24T11:00:00+00:00",
       "olasi_etki": "Euro ve faiz etkisi incelenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "Foreign Secretary Statement to the House of Commons: 23 November 2026",
-      "link": "https://www.gov.uk/government/speeches/foreign-secretary-statement-to-the-house-of-commons-23-november-2026",
-      "tarih": "2026-11-23T22:18:11+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
       "yon": "BELIRSIZ"
     }
   ]
