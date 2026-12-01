@@ -1,12 +1,12 @@
 {
   "surum": "V9.3",
-  "guncelleme": "2026-12-01T14:39:55.653345+00:00",
-  "haber_sayisi": 26,
+  "guncelleme": "2026-12-01T20:38:25.501098+00:00",
+  "haber_sayisi": 25,
   "kaynak_durumu": [
     {
       "kaynak": "FED",
       "durum": "BASARILI",
-      "haber_sayisi": 1
+      "haber_sayisi": 0
     },
     {
       "kaynak": "ECB",
@@ -20,6 +20,15 @@
     }
   ],
   "haberler": [
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Statement: FCDO summons Russian Chargé d’Affaires",
+      "link": "https://www.gov.uk/government/news/statement-fcdo-summons-russian-charge-daffaires",
+      "tarih": "2026-12-01T16:08:39+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
     {
       "kaynak": "ECB",
       "kategori": "Avrupa ekonomisi",
@@ -234,24 +243,6 @@
       "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125~26d1ade228.en.html",
       "tarih": "2026-11-25T10:00:00+00:00",
       "olasi_etki": "Euro ve faiz etkisi incelenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "Technology will not make peace for us, but used well, it can help us to build, protect and support it: UK statement at the UN Security Council",
-      "link": "https://www.gov.uk/government/speeches/technology-will-not-make-peace-for-us-but-used-well-it-can-help-us-to-build-protect-and-support-it-uk-statement-at-the-un-security-council",
-      "tarih": "2026-11-24T19:27:20+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "FED",
-      "kategori": "Para politikasi",
-      "baslik": "Minutes of the Board's discount rate meetings on October 19 and October 28, 2026",
-      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261124a.htm",
-      "tarih": "2026-11-24T19:00:00+00:00",
-      "olasi_etki": "Faiz ve dolar etkisi incelenmeli",
       "yon": "BELIRSIZ"
     }
   ]
