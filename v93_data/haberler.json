@@ -1,7 +1,7 @@
 {
   "surum": "V9.3",
-  "guncelleme": "2026-12-01T20:38:25.501098+00:00",
-  "haber_sayisi": 25,
+  "guncelleme": "2026-12-02T02:55:00.172555+00:00",
+  "haber_sayisi": 26,
   "kaynak_durumu": [
     {
       "kaynak": "FED",
@@ -16,10 +16,19 @@
     {
       "kaynak": "GOV.UK - FCDO",
       "durum": "BASARILI",
-      "haber_sayisi": 16
+      "haber_sayisi": 17
     }
   ],
   "haberler": [
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Respect for Syrian sovereignty and territorial integrity is crucial: UK Explanation of Vote at the UN General Assembly",
+      "link": "https://www.gov.uk/government/speeches/respect-for-syrian-sovereignty-and-territorial-integrity-is-crucial-uk-explanation-of-vote-at-the-un-general-assembly",
+      "tarih": "2026-12-01T21:26:07+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
     {
       "kaynak": "GOV.UK - FCDO",
       "kategori": "Jeopolitik risk",
@@ -52,7 +61,7 @@
       "kategori": "Jeopolitik risk",
       "baslik": "The United Kingdom remains steadfast in our commitment to a two-state solution, and to full implementation of Resolution 2803 as a pathway towards that goal: UK statement at the UN Security Council",
       "link": "https://www.gov.uk/government/speeches/the-united-kingdom-remains-steadfast-in-our-commitment-to-a-two-state-solution-and-to-full-implementation-of-resolution-2803-as-a-pathway-towards-that",
-      "tarih": "2026-11-30T18:11:21+00:00",
+      "tarih": "2026-11-30T18:11:00+00:00",
       "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
       "yon": "BELIRSIZ"
     },
