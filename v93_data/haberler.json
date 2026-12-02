@@ -1,7 +1,7 @@
 {
   "surum": "V9.3",
-  "guncelleme": "2026-12-02T14:52:23.023193+00:00",
-  "haber_sayisi": 26,
+  "guncelleme": "2026-12-02T20:35:31.740987+00:00",
+  "haber_sayisi": 30,
   "kaynak_durumu": [
     {
       "kaynak": "FED",
@@ -11,15 +11,69 @@
     {
       "kaynak": "ECB",
       "durum": "BASARILI",
-      "haber_sayisi": 10
+      "haber_sayisi": 12
     },
     {
       "kaynak": "GOV.UK - FCDO",
       "durum": "BASARILI",
-      "haber_sayisi": 16
+      "haber_sayisi": 18
     }
   ],
   "haberler": [
+    {
+      "kaynak": "ECB",
+      "kategori": "Avrupa ekonomisi",
+      "baslik": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
+      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
+      "tarih": "2026-12-02T17:30:00+00:00",
+      "olasi_etki": "Euro ve faiz etkisi incelenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "2026 Indo-Pacific Conference: Minister Winterton keynote speech",
+      "link": "https://www.gov.uk/government/speeches/2026-indo-pacific-conference-minister-winterton-keynote-speech",
+      "tarih": "2026-12-02T16:49:12+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "UK Statement at the Twenty-fifth Session of the Assembly of States Parties to the Rome Statute of the International Criminal Court",
+      "link": "https://www.gov.uk/government/speeches/uk-statement-at-the-twenty-fifth-session-of-the-assembly-of-states-parties-to-the-rome-statute-of-the-international-criminal-court",
+      "tarih": "2026-12-02T16:36:30+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "ECB",
+      "kategori": "Avrupa ekonomisi",
+      "baslik": "Philip R. Lane: Interview with Die Zeit",
+      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
+      "tarih": "2026-12-02T16:00:00+00:00",
+      "olasi_etki": "Euro ve faiz etkisi incelenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "The latest escalation is compounding an already dire humanitarian crisis in Yemen: UK statement at the UN Security Council",
+      "link": "https://www.gov.uk/government/speeches/the-latest-escalation-is-compounding-an-already-dire-humanitarian-crisis-in-yemen-uk-statement-at-the-un-security-council",
+      "tarih": "2026-12-02T15:51:23+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "ECB",
+      "kategori": "Avrupa ekonomisi",
+      "baslik": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
+      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
+      "tarih": "2026-12-02T15:00:00+00:00",
+      "olasi_etki": "Euro ve faiz etkisi incelenmeli",
+      "yon": "BELIRSIZ"
+    },
     {
       "kaynak": "GOV.UK - FCDO",
       "kategori": "Jeopolitik risk",
@@ -234,24 +288,6 @@
       "link": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
       "tarih": "2026-11-26T12:30:00+00:00",
       "olasi_etki": "Euro ve faiz etkisi incelenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "ECB",
-      "kategori": "Avrupa ekonomisi",
-      "baslik": "ECB and Sveriges Riksbank conclude agreement for Sweden to join T2",
-      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261125_1~6333a90f3a.en.html",
-      "tarih": "2026-11-25T17:30:00+00:00",
-      "olasi_etki": "Euro ve faiz etkisi incelenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "UK Medical teams deliver lifeline healthcare in Gaza",
-      "link": "https://www.gov.uk/government/news/uk-medical-teams-deliver-lifeline-healthcare-in-gaza",
-      "tarih": "2026-11-25T15:17:00+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
       "yon": "BELIRSIZ"
     }
   ]
