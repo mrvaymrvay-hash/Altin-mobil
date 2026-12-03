@@ -1,7 +1,7 @@
 {
   "surum": "V9.3",
-  "guncelleme": "2026-12-03T14:55:10.596063+00:00",
-  "haber_sayisi": 29,
+  "guncelleme": "2026-12-03T20:36:09.866188+00:00",
+  "haber_sayisi": 28,
   "kaynak_durumu": [
     {
       "kaynak": "FED",
@@ -16,10 +16,19 @@
     {
       "kaynak": "GOV.UK - FCDO",
       "durum": "BASARILI",
-      "haber_sayisi": 18
+      "haber_sayisi": 17
     }
   ],
   "haberler": [
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Attacks on civilian seafarers and shipping are unacceptable, and those responsible should be held to account: UK statement at the UN Security Council",
+      "link": "https://www.gov.uk/government/speeches/attacks-on-civilian-seafarers-and-shipping-are-unacceptable-and-those-responsible-should-be-held-to-account-uk-statement-at-the-un-security-council",
+      "tarih": "2026-12-03T17:17:49+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
     {
       "kaynak": "GOV.UK - FCDO",
       "kategori": "Jeopolitik risk",
@@ -261,24 +270,6 @@
       "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
       "tarih": "2026-11-27T09:00:00+00:00",
       "olasi_etki": "Euro ve faiz etkisi incelenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "International Day for the Elimination of Violence Against Women and Girls 2026: Joint statement to the OSCE",
-      "link": "https://www.gov.uk/government/speeches/international-day-for-the-elimination-of-violence-against-women-and-girls-2026-joint-statement-to-the-osce",
-      "tarih": "2026-11-26T15:37:48+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "93rd anniversary of the Holodomor: UK statement to the OSCE",
-      "link": "https://www.gov.uk/government/speeches/93rd-anniversary-of-the-holodomor-uk-statement-to-the-osce",
-      "tarih": "2026-11-26T15:33:48+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
       "yon": "BELIRSIZ"
     }
   ]
