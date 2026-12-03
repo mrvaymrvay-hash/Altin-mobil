@@ -1,7 +1,7 @@
 {
   "surum": "V9.3",
-  "guncelleme": "2026-12-03T09:13:18.007669+00:00",
-  "haber_sayisi": 30,
+  "guncelleme": "2026-12-03T14:55:10.596063+00:00",
+  "haber_sayisi": 29,
   "kaynak_durumu": [
     {
       "kaynak": "FED",
@@ -11,7 +11,7 @@
     {
       "kaynak": "ECB",
       "durum": "BASARILI",
-      "haber_sayisi": 12
+      "haber_sayisi": 11
     },
     {
       "kaynak": "GOV.UK - FCDO",
@@ -20,6 +20,33 @@
     }
   ],
   "haberler": [
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "UK Statement for Trade Negotiations Committee – November 2026",
+      "link": "https://www.gov.uk/government/speeches/uk-statement-for-trade-negotiations-committee-november-2026",
+      "tarih": "2026-12-03T13:58:17+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "UK statement to the OSCE Ministerial Council 2026: Lord Wood of Anfield",
+      "link": "https://www.gov.uk/government/speeches/uk-statement-to-the-osce-ministerial-council-2026-lord-wood-of-anfield",
+      "tarih": "2026-12-03T10:59:31+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Minister for International Development and Africa speech at Future Advocacy's 10th Anniversary Reception",
+      "link": "https://www.gov.uk/government/speeches/minister-for-international-development-and-africa-speech-at-future-advocacys-10th-anniversary-reception",
+      "tarih": "2026-12-03T09:48:28+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
     {
       "kaynak": "ECB",
       "kategori": "Avrupa ekonomisi",
@@ -34,7 +61,7 @@
       "kategori": "Jeopolitik risk",
       "baslik": "2026 Indo-Pacific Conference: Minister Winterton keynote speech",
       "link": "https://www.gov.uk/government/speeches/2026-indo-pacific-conference-minister-winterton-keynote-speech",
-      "tarih": "2026-12-02T16:49:12+00:00",
+      "tarih": "2026-12-02T16:49:00+00:00",
       "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
       "yon": "BELIRSIZ"
     },
@@ -252,42 +279,6 @@
       "link": "https://www.gov.uk/government/speeches/93rd-anniversary-of-the-holodomor-uk-statement-to-the-osce",
       "tarih": "2026-11-26T15:33:48+00:00",
       "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "Foreign Secretary welcomes next British Council Chair",
-      "link": "https://www.gov.uk/government/news/foreign-secretary-welcomes-next-british-council-chair--2",
-      "tarih": "2026-11-26T13:30:46+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "Report by the High Commissioner on National Minorities, November 2026: UK statement to the OSCE",
-      "link": "https://www.gov.uk/government/speeches/report-by-the-high-commissioner-on-national-minorities-november-2026-uk-statement-to-the-osce",
-      "tarih": "2026-11-26T13:10:27+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "Russia has violated the security architecture it helped create: UK statement to the OSCE",
-      "link": "https://www.gov.uk/government/speeches/russia-has-violated-the-security-architecture-it-helped-create-uk-statement-to-the-osce",
-      "tarih": "2026-11-26T13:09:42+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "ECB",
-      "kategori": "Avrupa ekonomisi",
-      "baslik": "Meeting of 28-29 October 2026",
-      "link": "https://www.ecb.europa.eu//press/accounts/2026/html/ecb.mg261126~ccf28c8071.en.html",
-      "tarih": "2026-11-26T12:30:00+00:00",
-      "olasi_etki": "Euro ve faiz etkisi incelenmeli",
       "yon": "BELIRSIZ"
     }
   ]
