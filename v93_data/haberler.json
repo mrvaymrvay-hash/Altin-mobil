@@ -1,7 +1,7 @@
 {
   "surum": "V9.3",
-  "guncelleme": "2026-12-04T07:57:59.331208+00:00",
-  "haber_sayisi": 28,
+  "guncelleme": "2026-12-04T13:50:19.761277+00:00",
+  "haber_sayisi": 32,
   "kaynak_durumu": [
     {
       "kaynak": "FED",
@@ -11,15 +11,105 @@
     {
       "kaynak": "ECB",
       "durum": "BASARILI",
-      "haber_sayisi": 11
+      "haber_sayisi": 12
     },
     {
       "kaynak": "GOV.UK - FCDO",
       "durum": "BASARILI",
-      "haber_sayisi": 17
+      "haber_sayisi": 20
     }
   ],
   "haberler": [
+    {
+      "kaynak": "ECB",
+      "kategori": "Avrupa ekonomisi",
+      "baslik": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
+      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
+      "tarih": "2026-12-04T13:00:00+00:00",
+      "olasi_etki": "Euro ve faiz etkisi incelenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Joint statement: UK and South Africa agree ambitious new programme of cooperation at the 14th Session of the UK-SA Bilateral Forum - 26 November 2026",
+      "link": "https://www.gov.uk/government/news/joint-statement-uk-and-south-africa-agree-ambitious-new-programme-of-cooperation-at-the-14th-session-of-the-uk-sa-bilateral-forum-26-november-2026",
+      "tarih": "2026-12-04T12:07:53+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Women, Peace and Security: joint statement to the OSCE Ministerial Council 2026",
+      "link": "https://www.gov.uk/government/speeches/women-peace-and-security-joint-statement-to-the-osce-ministerial-council-2026",
+      "tarih": "2026-12-04T11:51:53+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Human Rights situation in Belarus: joint statement to the OSCE Ministerial Council 2026",
+      "link": "https://www.gov.uk/government/speeches/human-rights-situation-in-belarus-joint-statement-to-the-osce-ministerial-council-2026",
+      "tarih": "2026-12-04T11:46:41+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Human rights and fundamental freedoms: joint statement to the OSCE Ministerial Council 2026",
+      "link": "https://www.gov.uk/government/speeches/human-rights-and-fundamental-freedoms-joint-statement-to-the-osce-ministerial-council-2026",
+      "tarih": "2026-12-04T11:45:34+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Return of Ukrainian children: joint statement to the OSCE Ministerial Council 2026",
+      "link": "https://www.gov.uk/government/speeches/return-of-ukrainian-children-joint-statement-to-the-osce-ministerial-council-2026",
+      "tarih": "2026-12-04T11:36:59+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Roadmap for the Prevention and Eradication of Torture: joint statement to the OSCE Ministerial Council 2026",
+      "link": "https://www.gov.uk/government/speeches/roadmap-for-the-prevention-and-eradication-of-torture-joint-statement-to-the-osce-ministerial-council-2026",
+      "tarih": "2026-12-04T10:54:39+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Supporting a just and lasting peace in Ukraine: UK closing statement to the OSCE Ministerial Council 2026",
+      "link": "https://www.gov.uk/government/speeches/supporting-a-just-and-lasting-peace-in-ukraine-uk-closing-statement-to-the-osce-ministerial-council-2026",
+      "tarih": "2026-12-04T10:38:01+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Reducing military risks through the OSCE: joint statement by Switzerland, the UK and Norway",
+      "link": "https://www.gov.uk/government/speeches/reducing-military-risks-through-the-osce-joint-statement-by-switzerland-the-uk-and-norway",
+      "tarih": "2026-12-04T10:21:46+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "ECB",
+      "kategori": "Avrupa ekonomisi",
+      "baslik": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
+      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
+      "tarih": "2026-12-04T08:15:00+00:00",
+      "olasi_etki": "Euro ve faiz etkisi incelenmeli",
+      "yon": "BELIRSIZ"
+    },
     {
       "kaynak": "GOV.UK - FCDO",
       "kategori": "Jeopolitik risk",
@@ -52,7 +142,7 @@
       "kategori": "Jeopolitik risk",
       "baslik": "Minister for International Development and Africa speech at Future Advocacy's 10th Anniversary Reception",
       "link": "https://www.gov.uk/government/speeches/minister-for-international-development-and-africa-speech-at-future-advocacys-10th-anniversary-reception",
-      "tarih": "2026-12-03T09:48:28+00:00",
+      "tarih": "2026-12-03T09:48:00+00:00",
       "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
       "yon": "BELIRSIZ"
     },
@@ -183,30 +273,12 @@
       "yon": "BELIRSIZ"
     },
     {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "Joint statement on the need to hold elections in Palestine",
-      "link": "https://www.gov.uk/government/news/joint-statement-on-the-need-to-hold-elections-in-palestine",
-      "tarih": "2026-11-30T17:33:00+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
       "kaynak": "ECB",
       "kategori": "Avrupa ekonomisi",
       "baslik": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
       "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
       "tarih": "2026-11-30T14:30:00+00:00",
       "olasi_etki": "Euro ve faiz etkisi incelenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "UK commits new support for Palestinian refugees as winter floods hit Gaza",
-      "link": "https://www.gov.uk/government/news/uk-commits-new-support-for-palestinian-refugees-as-winter-floods-hit-gaza",
-      "tarih": "2026-11-30T14:22:00+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
       "yon": "BELIRSIZ"
     },
     {
@@ -219,15 +291,6 @@
       "yon": "BELIRSIZ"
     },
     {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "Joint statement on the Falkland Islands from the Foreign Secretary and Attorney General",
-      "link": "https://www.gov.uk/government/news/joint-statement-on-the-falkland-islands-from-the-foreign-secretary-and-attorney-general",
-      "tarih": "2026-11-28T12:02:32+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
       "kaynak": "ECB",
       "kategori": "Avrupa ekonomisi",
       "baslik": "Boris Vujčić: Interview with Kurier",
@@ -237,38 +300,11 @@
       "yon": "BELIRSIZ"
     },
     {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "Minister of State for International Development speech at the RSA-UK Bilateral Forum Reception",
-      "link": "https://www.gov.uk/government/speeches/minister-of-state-for-international-development-speech-at-the-rsa-uk-bilateral-forum-reception",
-      "tarih": "2026-11-27T15:34:31+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "UK education support in Syria reaches one million children",
-      "link": "https://www.gov.uk/government/news/uk-education-support-in-syria-reaches-one-million-children",
-      "tarih": "2026-11-27T14:09:00+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
       "kaynak": "ECB",
       "kategori": "Avrupa ekonomisi",
       "baslik": "Decisions taken by the Governing Council of the ECB (in addition to decisions setting interest rates)",
       "link": "https://www.ecb.europa.eu//press/govcdec/otherdec/2026/html/ecb.gc261127~13ecadc0f2.en.html",
       "tarih": "2026-11-27T14:00:00+00:00",
-      "olasi_etki": "Euro ve faiz etkisi incelenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "ECB",
-      "kategori": "Avrupa ekonomisi",
-      "baslik": "ECB Consumer Expectations Survey results – October 2026",
-      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261127~2e53af695e.en.html",
-      "tarih": "2026-11-27T09:00:00+00:00",
       "olasi_etki": "Euro ve faiz etkisi incelenmeli",
       "yon": "BELIRSIZ"
     }
