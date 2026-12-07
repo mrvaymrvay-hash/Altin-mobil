@@ -1,7 +1,7 @@
 {
   "surum": "V9.3",
-  "guncelleme": "2026-12-07T13:54:33.602694+00:00",
-  "haber_sayisi": 29,
+  "guncelleme": "2026-12-07T19:58:52.926270+00:00",
+  "haber_sayisi": 28,
   "kaynak_durumu": [
     {
       "kaynak": "FED",
@@ -11,7 +11,7 @@
     {
       "kaynak": "ECB",
       "durum": "BASARILI",
-      "haber_sayisi": 9
+      "haber_sayisi": 8
     },
     {
       "kaynak": "GOV.UK - FCDO",
@@ -20,6 +20,15 @@
     }
   ],
   "haberler": [
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Myanmar must now take responsibility for its actions and implement the ICJ's judgment: UK statement at the UN Security Council",
+      "link": "https://www.gov.uk/government/speeches/myanmar-must-now-take-responsibility-for-its-actions-and-implement-the-icjs-judgment-uk-statement-at-the-un-security-council",
+      "tarih": "2026-12-07T16:25:29+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
     {
       "kaynak": "GOV.UK - FCDO",
       "kategori": "Jeopolitik risk",
@@ -44,6 +53,15 @@
       "baslik": "Speech by Blaise Metreweli, Chief of SIS, 5 December 2026",
       "link": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
       "tarih": "2026-12-05T10:41:00+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Statement by the International Contact Group for the Great Lakes Region",
+      "link": "https://www.gov.uk/government/news/statement-by-the-international-contact-group-for-the-great-lakes-region",
+      "tarih": "2026-12-05T00:00:00+00:00",
       "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
       "yon": "BELIRSIZ"
     },
@@ -201,30 +219,12 @@
       "yon": "BELIRSIZ"
     },
     {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "Minister for International Development and Africa speech at Future Advocacy's 10th Anniversary Reception",
-      "link": "https://www.gov.uk/government/speeches/minister-for-international-development-and-africa-speech-at-future-advocacys-10th-anniversary-reception",
-      "tarih": "2026-12-03T09:48:00+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
       "kaynak": "ECB",
       "kategori": "Avrupa ekonomisi",
       "baslik": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
       "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
       "tarih": "2026-12-02T17:30:00+00:00",
       "olasi_etki": "Euro ve faiz etkisi incelenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "2026 Indo-Pacific Conference: Minister Winterton keynote speech",
-      "link": "https://www.gov.uk/government/speeches/2026-indo-pacific-conference-minister-winterton-keynote-speech",
-      "tarih": "2026-12-02T16:49:00+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
       "yon": "BELIRSIZ"
     },
     {
@@ -269,15 +269,6 @@
       "baslik": "Piero Cipollone: Interview with The Banker",
       "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
       "tarih": "2026-12-01T08:00:00+00:00",
-      "olasi_etki": "Euro ve faiz etkisi incelenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "ECB",
-      "kategori": "Avrupa ekonomisi",
-      "baslik": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
-      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
-      "tarih": "2026-11-30T14:30:00+00:00",
       "olasi_etki": "Euro ve faiz etkisi incelenmeli",
       "yon": "BELIRSIZ"
     }
