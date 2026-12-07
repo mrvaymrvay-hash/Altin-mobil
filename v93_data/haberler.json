@@ -1,7 +1,7 @@
 {
   "surum": "V9.3",
-  "guncelleme": "2026-12-07T08:14:32.350268+00:00",
-  "haber_sayisi": 30,
+  "guncelleme": "2026-12-07T13:54:33.602694+00:00",
+  "haber_sayisi": 29,
   "kaynak_durumu": [
     {
       "kaynak": "FED",
@@ -11,7 +11,7 @@
     {
       "kaynak": "ECB",
       "durum": "BASARILI",
-      "haber_sayisi": 10
+      "haber_sayisi": 9
     },
     {
       "kaynak": "GOV.UK - FCDO",
@@ -20,6 +20,24 @@
     }
   ],
   "haberler": [
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "UK statement for the 40th Special Session of the UN Human Rights Council to address the situation of human rights of Rohingya Muslims and other minorities in Myanmar, following the judgment of the International Court of Justice.",
+      "link": "https://www.gov.uk/government/speeches/uk-statement-for-the-40th-special-session-of-the-un-human-rights-council-to-address-the-situation-of-human-rights-of-rohingya-muslims-and-other-minori",
+      "tarih": "2026-12-07T13:44:07+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Change of His Majesty’s Ambassador to Lebanon",
+      "link": "https://www.gov.uk/government/news/change-of-his-majestys-ambassador-to-lebanon",
+      "tarih": "2026-12-07T13:23:00+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
     {
       "kaynak": "GOV.UK - FCDO",
       "kategori": "Jeopolitik risk",
@@ -43,7 +61,7 @@
       "kategori": "Jeopolitik risk",
       "baslik": "Ministerial Conference on Combatting the Shadow Fleet and the Circumvention of Sanctions",
       "link": "https://www.gov.uk/government/news/ministerial-conference-on-combatting-the-shadow-fleet-and-the-circumvention-of-sanctions",
-      "tarih": "2026-12-04T15:26:02+00:00",
+      "tarih": "2026-12-04T15:26:00+00:00",
       "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
       "yon": "BELIRSIZ"
     },
@@ -210,30 +228,12 @@
       "yon": "BELIRSIZ"
     },
     {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "UK Statement at the Twenty-fifth Session of the Assembly of States Parties to the Rome Statute of the International Criminal Court",
-      "link": "https://www.gov.uk/government/speeches/uk-statement-at-the-twenty-fifth-session-of-the-assembly-of-states-parties-to-the-rome-statute-of-the-international-criminal-court",
-      "tarih": "2026-12-02T16:36:30+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
       "kaynak": "ECB",
       "kategori": "Avrupa ekonomisi",
       "baslik": "Philip R. Lane: Interview with Die Zeit",
       "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
       "tarih": "2026-12-02T16:00:00+00:00",
       "olasi_etki": "Euro ve faiz etkisi incelenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "The latest escalation is compounding an already dire humanitarian crisis in Yemen: UK statement at the UN Security Council",
-      "link": "https://www.gov.uk/government/speeches/the-latest-escalation-is-compounding-an-already-dire-humanitarian-crisis-in-yemen-uk-statement-at-the-un-security-council",
-      "tarih": "2026-12-02T15:51:00+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
       "yon": "BELIRSIZ"
     },
     {
@@ -278,15 +278,6 @@
       "baslik": "Christine Lagarde: Hearing of the Committee on Economic and Monetary Affairs of the European Parliament",
       "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261130~d2ee564cfe.en.html",
       "tarih": "2026-11-30T14:30:00+00:00",
-      "olasi_etki": "Euro ve faiz etkisi incelenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "ECB",
-      "kategori": "Avrupa ekonomisi",
-      "baslik": "Piero Cipollone: Interview with The Asian Banker",
-      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261130~cc79fb101a.en.html",
-      "tarih": "2026-11-30T10:00:00+00:00",
       "olasi_etki": "Euro ve faiz etkisi incelenmeli",
       "yon": "BELIRSIZ"
     }
