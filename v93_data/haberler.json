@@ -1,7 +1,7 @@
 {
   "surum": "V9.3",
-  "guncelleme": "2026-12-08T07:55:04.358541+00:00",
-  "haber_sayisi": 29,
+  "guncelleme": "2026-12-08T13:50:01.144194+00:00",
+  "haber_sayisi": 28,
   "kaynak_durumu": [
     {
       "kaynak": "FED",
@@ -11,7 +11,7 @@
     {
       "kaynak": "ECB",
       "durum": "BASARILI",
-      "haber_sayisi": 9
+      "haber_sayisi": 8
     },
     {
       "kaynak": "GOV.UK - FCDO",
@@ -20,6 +20,15 @@
     }
   ],
   "haberler": [
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Reaffirming OSCE commitments to counter antisemitism: joint statement to the OSCE Ministerial Council 2026",
+      "link": "https://www.gov.uk/government/speeches/reaffirming-osce-commitments-to-counter-antisemitism-joint-statement-to-the-osce-ministerial-council-2026",
+      "tarih": "2026-12-08T08:23:25+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
     {
       "kaynak": "ECB",
       "kategori": "Avrupa ekonomisi",
@@ -219,15 +228,6 @@
       "yon": "BELIRSIZ"
     },
     {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "Attacks on civilian seafarers and shipping are unacceptable, and those responsible should be held to account: UK statement at the UN Security Council",
-      "link": "https://www.gov.uk/government/speeches/attacks-on-civilian-seafarers-and-shipping-are-unacceptable-and-those-responsible-should-be-held-to-account-uk-statement-at-the-un-security-council",
-      "tarih": "2026-12-03T17:17:49+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
       "kaynak": "ECB",
       "kategori": "Avrupa ekonomisi",
       "baslik": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
@@ -269,15 +269,6 @@
       "baslik": "Christine Lagarde: Why financial literacy matters for Europe’s future",
       "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
       "tarih": "2026-12-02T08:40:00+00:00",
-      "olasi_etki": "Euro ve faiz etkisi incelenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "ECB",
-      "kategori": "Avrupa ekonomisi",
-      "baslik": "Piero Cipollone: Interview with The Banker",
-      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261201~8bea2e3164.en.html",
-      "tarih": "2026-12-01T08:00:00+00:00",
       "olasi_etki": "Euro ve faiz etkisi incelenmeli",
       "yon": "BELIRSIZ"
     }
