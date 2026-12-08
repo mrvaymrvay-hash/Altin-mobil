@@ -1,6 +1,6 @@
 {
   "surum": "V9.3",
-  "guncelleme": "2026-12-07T19:58:52.926270+00:00",
+  "guncelleme": "2026-12-08T01:53:16.160496+00:00",
   "haber_sayisi": 28,
   "kaynak_durumu": [
     {
@@ -20,6 +20,24 @@
     }
   ],
   "haberler": [
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "The United Kingdom remains committed to a lasting diplomatic solution that ensures Iran never develops or acquires a nuclear weapon: UK statement at the UN Security Council",
+      "link": "https://www.gov.uk/government/speeches/the-united-kingdom-remains-committed-to-a-lasting-diplomatic-solution-that-ensures-iran-never-develops-or-acquires-a-nuclear-weapon-uk-statement-at-th",
+      "tarih": "2026-12-07T21:52:42+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Joint Statement on the Human Rights Situation in China",
+      "link": "https://www.gov.uk/government/speeches/joint-statement-on-the-human-rights-situation-in-china",
+      "tarih": "2026-12-07T19:59:50+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
     {
       "kaynak": "GOV.UK - FCDO",
       "kategori": "Jeopolitik risk",
@@ -197,24 +215,6 @@
       "baslik": "Attacks on civilian seafarers and shipping are unacceptable, and those responsible should be held to account: UK statement at the UN Security Council",
       "link": "https://www.gov.uk/government/speeches/attacks-on-civilian-seafarers-and-shipping-are-unacceptable-and-those-responsible-should-be-held-to-account-uk-statement-at-the-un-security-council",
       "tarih": "2026-12-03T17:17:49+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "UK Statement for Trade Negotiations Committee – November 2026",
-      "link": "https://www.gov.uk/government/speeches/uk-statement-for-trade-negotiations-committee-november-2026",
-      "tarih": "2026-12-03T13:58:17+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "UK statement to the OSCE Ministerial Council 2026: Lord Wood of Anfield",
-      "link": "https://www.gov.uk/government/speeches/uk-statement-to-the-osce-ministerial-council-2026-lord-wood-of-anfield",
-      "tarih": "2026-12-03T10:59:31+00:00",
       "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
       "yon": "BELIRSIZ"
     },
