@@ -1,6 +1,6 @@
 {
   "surum": "V9.3",
-  "guncelleme": "2026-12-08T13:50:01.144194+00:00",
+  "guncelleme": "2026-12-08T19:36:16.340426+00:00",
   "haber_sayisi": 28,
   "kaynak_durumu": [
     {
@@ -20,6 +20,24 @@
     }
   ],
   "haberler": [
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "The United Kingdom supports an integrated international approach to tackling drug trafficking in Africa: UK statement at the UN Security Council",
+      "link": "https://www.gov.uk/government/speeches/the-united-kingdom-supports-an-integrated-international-approach-to-tackling-drug-trafficking-in-africa-uk-statement-at-the-un-security-council",
+      "tarih": "2026-12-08T19:07:49+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "We remain committed to upholding UNCLOS, to supporting the implementation of the BBNJ Agreement and to working with partners to protect marine life and support sustainable fisheries: UK statement at the UN General Assembly",
+      "link": "https://www.gov.uk/government/speeches/we-remain-committed-to-upholding-unclos-to-supporting-the-implementation-of-the-bbnj-agreement-and-to-working-with-partners-to-protect-marine-life-and",
+      "tarih": "2026-12-08T16:04:00+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
     {
       "kaynak": "GOV.UK - FCDO",
       "kategori": "Jeopolitik risk",
@@ -197,24 +215,6 @@
       "baslik": "Roadmap for the Prevention and Eradication of Torture: joint statement to the OSCE Ministerial Council 2026",
       "link": "https://www.gov.uk/government/speeches/roadmap-for-the-prevention-and-eradication-of-torture-joint-statement-to-the-osce-ministerial-council-2026",
       "tarih": "2026-12-04T10:54:39+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "Supporting a just and lasting peace in Ukraine: UK closing statement to the OSCE Ministerial Council 2026",
-      "link": "https://www.gov.uk/government/speeches/supporting-a-just-and-lasting-peace-in-ukraine-uk-closing-statement-to-the-osce-ministerial-council-2026",
-      "tarih": "2026-12-04T10:38:01+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "Reducing military risks through the OSCE: joint statement by Switzerland, the UK and Norway",
-      "link": "https://www.gov.uk/government/speeches/reducing-military-risks-through-the-osce-joint-statement-by-switzerland-the-uk-and-norway",
-      "tarih": "2026-12-04T10:21:46+00:00",
       "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
       "yon": "BELIRSIZ"
     },
