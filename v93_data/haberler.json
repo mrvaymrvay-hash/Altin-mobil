@@ -1,7 +1,7 @@
 {
   "surum": "V9.3",
-  "guncelleme": "2026-12-09T08:33:33.938726+00:00",
-  "haber_sayisi": 28,
+  "guncelleme": "2026-12-09T14:22:50.373246+00:00",
+  "haber_sayisi": 26,
   "kaynak_durumu": [
     {
       "kaynak": "FED",
@@ -11,7 +11,7 @@
     {
       "kaynak": "ECB",
       "durum": "BASARILI",
-      "haber_sayisi": 8
+      "haber_sayisi": 6
     },
     {
       "kaynak": "GOV.UK - FCDO",
@@ -23,9 +23,18 @@
     {
       "kaynak": "GOV.UK - FCDO",
       "kategori": "Jeopolitik risk",
+      "baslik": "UK steps up engagement with Venezuela and pledges new support for earthquake recovery",
+      "link": "https://www.gov.uk/government/news/uk-steps-up-engagement-with-venezuela-and-pledges-new-support-for-earthquake-recovery",
+      "tarih": "2026-12-09T10:14:31+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
       "baslik": "Foreign Secretary Statement on an individual charged for surveillance of FCDO staff in the UK",
       "link": "https://www.gov.uk/government/news/foreign-secretary-statement-on-an-individual-charged-for-surveillance-of-fcdo-staff-in-the-uk",
-      "tarih": "2026-12-09T08:05:15+00:00",
+      "tarih": "2026-12-09T08:05:00+00:00",
       "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
       "yon": "BELIRSIZ"
     },
@@ -210,15 +219,6 @@
       "yon": "BELIRSIZ"
     },
     {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "Return of Ukrainian children: joint statement to the OSCE Ministerial Council 2026",
-      "link": "https://www.gov.uk/government/speeches/return-of-ukrainian-children-joint-statement-to-the-osce-ministerial-council-2026",
-      "tarih": "2026-12-04T11:36:59+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
       "kaynak": "ECB",
       "kategori": "Avrupa ekonomisi",
       "baslik": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
@@ -251,24 +251,6 @@
       "baslik": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
       "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
       "tarih": "2026-12-02T15:00:00+00:00",
-      "olasi_etki": "Euro ve faiz etkisi incelenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "ECB",
-      "kategori": "Avrupa ekonomisi",
-      "baslik": "ECB publishes new digital euro progress report",
-      "link": "https://www.ecb.europa.eu//press/pr/date/2026/html/ecb.pr261202~8d3afd2a05.en.html",
-      "tarih": "2026-12-02T09:00:00+00:00",
-      "olasi_etki": "Euro ve faiz etkisi incelenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "ECB",
-      "kategori": "Avrupa ekonomisi",
-      "baslik": "Christine Lagarde: Why financial literacy matters for Europe’s future",
-      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202~325cf9f695.en.html",
-      "tarih": "2026-12-02T08:40:00+00:00",
       "olasi_etki": "Euro ve faiz etkisi incelenmeli",
       "yon": "BELIRSIZ"
     }
