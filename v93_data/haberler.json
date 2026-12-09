@@ -1,6 +1,6 @@
 {
   "surum": "V9.3",
-  "guncelleme": "2026-12-09T01:53:52.168262+00:00",
+  "guncelleme": "2026-12-09T08:33:33.938726+00:00",
   "haber_sayisi": 28,
   "kaynak_durumu": [
     {
@@ -20,6 +20,15 @@
     }
   ],
   "haberler": [
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Foreign Secretary Statement on an individual charged for surveillance of FCDO staff in the UK",
+      "link": "https://www.gov.uk/government/news/foreign-secretary-statement-on-an-individual-charged-for-surveillance-of-fcdo-staff-in-the-uk",
+      "tarih": "2026-12-09T08:05:15+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
     {
       "kaynak": "GOV.UK - FCDO",
       "kategori": "Jeopolitik risk",
@@ -206,15 +215,6 @@
       "baslik": "Return of Ukrainian children: joint statement to the OSCE Ministerial Council 2026",
       "link": "https://www.gov.uk/government/speeches/return-of-ukrainian-children-joint-statement-to-the-osce-ministerial-council-2026",
       "tarih": "2026-12-04T11:36:59+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "Roadmap for the Prevention and Eradication of Torture: joint statement to the OSCE Ministerial Council 2026",
-      "link": "https://www.gov.uk/government/speeches/roadmap-for-the-prevention-and-eradication-of-torture-joint-statement-to-the-osce-ministerial-council-2026",
-      "tarih": "2026-12-04T10:54:39+00:00",
       "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
       "yon": "BELIRSIZ"
     },
