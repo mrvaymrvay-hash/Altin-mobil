@@ -1,17 +1,17 @@
 {
   "surum": "V9.3",
-  "guncelleme": "2026-12-09T14:22:50.373246+00:00",
+  "guncelleme": "2026-12-09T19:38:55.731532+00:00",
   "haber_sayisi": 26,
   "kaynak_durumu": [
     {
       "kaynak": "FED",
       "durum": "BASARILI",
-      "haber_sayisi": 0
+      "haber_sayisi": 2
     },
     {
       "kaynak": "ECB",
       "durum": "BASARILI",
-      "haber_sayisi": 6
+      "haber_sayisi": 4
     },
     {
       "kaynak": "GOV.UK - FCDO",
@@ -20,6 +20,60 @@
     }
   ],
   "haberler": [
+    {
+      "kaynak": "FED",
+      "kategori": "Para politikasi",
+      "baslik": "Federal Reserve issues FOMC statement",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "tarih": "2026-12-09T19:00:00+00:00",
+      "olasi_etki": "Faiz ve dolar etkisi incelenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "FED",
+      "kategori": "Para politikasi",
+      "baslik": "Federal Reserve Board and Federal Open Market Committee release economic projections from the December 8-9 FOMC meeting",
+      "link": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209b.htm",
+      "tarih": "2026-12-09T19:00:00+00:00",
+      "olasi_etki": "Faiz ve dolar etkisi incelenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Warfare is changing, but international humanitarian law continues to apply to all means and methods of warfare: UK statement at the UN Security Council",
+      "link": "https://www.gov.uk/government/speeches/warfare-is-changing-but-international-humanitarian-law-continues-to-apply-to-all-means-and-methods-of-warfare-uk-statement-at-the-un-security-council--2",
+      "tarih": "2026-12-09T18:47:18+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "The people of eastern DRC need to see the benefits of diplomacy reflected in their daily lives: UK statement at the UN Security Council",
+      "link": "https://www.gov.uk/government/speeches/the-people-of-eastern-drc-need-to-see-the-benefits-of-diplomacy-reflected-in-their-daily-lives-uk-statement-at-the-un-security-council",
+      "tarih": "2026-12-09T18:42:56+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Our shared priority must be to uphold the rules of war, effectively deliver humanitarian assistance, and act before crises become overwhelming: UK statement at the UN General Assembly.",
+      "link": "https://www.gov.uk/government/speeches/our-shared-priority-must-be-to-uphold-the-rules-of-war-effectively-deliver-humanitarian-assistance-and-act-before-crises-become-overwhelming-uk-statem",
+      "tarih": "2026-12-09T18:40:44+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "ECB",
+      "kategori": "Avrupa ekonomisi",
+      "baslik": "Frank Elderson: Bank resilience in the age of AI and emerging risks to cryptography",
+      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261209~e64049f200.en.html",
+      "tarih": "2026-12-09T17:30:00+00:00",
+      "olasi_etki": "Euro ve faiz etkisi incelenmeli",
+      "yon": "BELIRSIZ"
+    },
     {
       "kaynak": "GOV.UK - FCDO",
       "kategori": "Jeopolitik risk",
@@ -192,65 +246,11 @@
       "yon": "BELIRSIZ"
     },
     {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "Women, Peace and Security: joint statement to the OSCE Ministerial Council 2026",
-      "link": "https://www.gov.uk/government/speeches/women-peace-and-security-joint-statement-to-the-osce-ministerial-council-2026",
-      "tarih": "2026-12-04T11:51:53+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "Human Rights situation in Belarus: joint statement to the OSCE Ministerial Council 2026",
-      "link": "https://www.gov.uk/government/speeches/human-rights-situation-in-belarus-joint-statement-to-the-osce-ministerial-council-2026",
-      "tarih": "2026-12-04T11:46:41+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "Human rights and fundamental freedoms: joint statement to the OSCE Ministerial Council 2026",
-      "link": "https://www.gov.uk/government/speeches/human-rights-and-fundamental-freedoms-joint-statement-to-the-osce-ministerial-council-2026",
-      "tarih": "2026-12-04T11:45:34+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
       "kaynak": "ECB",
       "kategori": "Avrupa ekonomisi",
       "baslik": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
       "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
       "tarih": "2026-12-04T08:15:00+00:00",
-      "olasi_etki": "Euro ve faiz etkisi incelenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "ECB",
-      "kategori": "Avrupa ekonomisi",
-      "baslik": "Boris Vujčić: Effective macroprudential policy in an uncertain world",
-      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_2~0eb24b6429.en.html",
-      "tarih": "2026-12-02T17:30:00+00:00",
-      "olasi_etki": "Euro ve faiz etkisi incelenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "ECB",
-      "kategori": "Avrupa ekonomisi",
-      "baslik": "Philip R. Lane: Interview with Die Zeit",
-      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261202~515cd68caf.en.html",
-      "tarih": "2026-12-02T16:00:00+00:00",
-      "olasi_etki": "Euro ve faiz etkisi incelenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "ECB",
-      "kategori": "Avrupa ekonomisi",
-      "baslik": "Philip R. Lane: The euro yield curve: 2026 versus 2019",
-      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261202_1~29936d0754.en.html",
-      "tarih": "2026-12-02T15:00:00+00:00",
       "olasi_etki": "Euro ve faiz etkisi incelenmeli",
       "yon": "BELIRSIZ"
     }
