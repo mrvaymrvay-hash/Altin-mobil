@@ -1,6 +1,6 @@
 {
   "surum": "V9.3",
-  "guncelleme": "2026-12-10T14:28:07.298401+00:00",
+  "guncelleme": "2026-12-10T19:59:41.789802+00:00",
   "haber_sayisi": 27,
   "kaynak_durumu": [
     {
@@ -20,6 +20,42 @@
     }
   ],
   "haberler": [
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "The Taliban's policies towards women and girls are a profound violation of fundamental rights: UK Statement at the UN Security Council",
+      "link": "https://www.gov.uk/government/speeches/the-talibans-policies-towards-women-and-girls-are-a-profound-violation-of-fundamental-rights-uk-statement-at-the-un-security-council",
+      "tarih": "2026-12-10T16:53:05+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Human Rights Day: Joint statement to the OSCE, December 2026",
+      "link": "https://www.gov.uk/government/speeches/human-rights-day-joint-statement-to-the-osce-december-2026",
+      "tarih": "2026-12-10T16:04:02+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Combatting religious intolerance and defending freedom of religion or belief: UK statement to the OSCE, December 2026",
+      "link": "https://www.gov.uk/government/speeches/combatting-religious-intolerance-and-defending-freedom-of-religion-or-belief-uk-statement-to-the-osce-december-2026",
+      "tarih": "2026-12-10T14:41:49+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Russia's attacks on Ukrainian civilians and threats to diplomatic missions: UK statement to the OSCE",
+      "link": "https://www.gov.uk/government/speeches/russias-attacks-on-ukrainian-civilians-and-threats-to-diplomatic-missions-uk-statement-to-the-osce",
+      "tarih": "2026-12-10T14:40:31+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
     {
       "kaynak": "GOV.UK - FCDO",
       "kategori": "Jeopolitik risk",
@@ -206,42 +242,6 @@
       "baslik": "Statement by the International Contact Group for the Great Lakes Region",
       "link": "https://www.gov.uk/government/news/statement-by-the-international-contact-group-for-the-great-lakes-region",
       "tarih": "2026-12-05T00:00:00+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "Joint Statement: UK and African Union Commission High-Level Dialogue 2026",
-      "link": "https://www.gov.uk/government/news/joint-statement-uk-and-african-union-commission-high-level-dialogue-2026",
-      "tarih": "2026-12-04T16:59:06+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "Ministerial Conference on Combatting the Shadow Fleet and the Circumvention of Sanctions",
-      "link": "https://www.gov.uk/government/news/ministerial-conference-on-combatting-the-shadow-fleet-and-the-circumvention-of-sanctions",
-      "tarih": "2026-12-04T15:26:00+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "Protecting journalists and defending media freedom: joint statement to the OSCE Ministerial Council 2026",
-      "link": "https://www.gov.uk/government/speeches/protecting-journalists-and-defending-media-freedom-joint-statement-to-the-osce-ministerial-council-2026",
-      "tarih": "2026-12-04T15:20:17+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "Human Rights in the Russian Federation: joint statement to the OSCE Ministerial Council 2026",
-      "link": "https://www.gov.uk/government/speeches/human-rights-in-the-russian-federation-joint-statement-to-the-osce-ministerial-council-2026",
-      "tarih": "2026-12-04T15:12:29+00:00",
       "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
       "yon": "BELIRSIZ"
     },
