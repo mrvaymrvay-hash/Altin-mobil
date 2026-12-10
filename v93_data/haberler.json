@@ -1,6 +1,6 @@
 {
   "surum": "V9.3",
-  "guncelleme": "2026-12-10T08:45:06.504302+00:00",
+  "guncelleme": "2026-12-10T14:28:07.298401+00:00",
   "haber_sayisi": 27,
   "kaynak_durumu": [
     {
@@ -20,6 +20,15 @@
     }
   ],
   "haberler": [
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Change of His Majesty’s Ambassador to Mexico",
+      "link": "https://www.gov.uk/government/news/change-of-his-majestys-ambassador-to-mexico--2",
+      "tarih": "2026-12-10T11:05:49+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
     {
       "kaynak": "ECB",
       "kategori": "Avrupa ekonomisi",
@@ -243,15 +252,6 @@
       "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
       "tarih": "2026-12-04T13:00:00+00:00",
       "olasi_etki": "Euro ve faiz etkisi incelenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "Joint statement: UK and South Africa agree ambitious new programme of cooperation at the 14th Session of the UK-SA Bilateral Forum - 26 November 2026",
-      "link": "https://www.gov.uk/government/news/joint-statement-uk-and-south-africa-agree-ambitious-new-programme-of-cooperation-at-the-14th-session-of-the-uk-sa-bilateral-forum-26-november-2026",
-      "tarih": "2026-12-04T12:07:53+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
       "yon": "BELIRSIZ"
     },
     {
