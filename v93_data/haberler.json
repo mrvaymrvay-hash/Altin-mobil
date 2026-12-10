@@ -1,7 +1,7 @@
 {
   "surum": "V9.3",
-  "guncelleme": "2026-12-10T02:23:35.547164+00:00",
-  "haber_sayisi": 26,
+  "guncelleme": "2026-12-10T08:45:06.504302+00:00",
+  "haber_sayisi": 27,
   "kaynak_durumu": [
     {
       "kaynak": "FED",
@@ -11,7 +11,7 @@
     {
       "kaynak": "ECB",
       "durum": "BASARILI",
-      "haber_sayisi": 4
+      "haber_sayisi": 5
     },
     {
       "kaynak": "GOV.UK - FCDO",
@@ -20,6 +20,15 @@
     }
   ],
   "haberler": [
+    {
+      "kaynak": "ECB",
+      "kategori": "Avrupa ekonomisi",
+      "baslik": "Frank Elderson: Interview with Milano Finanza",
+      "link": "https://www.ecb.europa.eu//press/inter/date/2026/html/ecb.in261209~58445ec832.en.html",
+      "tarih": "2026-12-10T07:00:00+00:00",
+      "olasi_etki": "Euro ve faiz etkisi incelenmeli",
+      "yon": "BELIRSIZ"
+    },
     {
       "kaynak": "FED",
       "kategori": "Para politikasi",
