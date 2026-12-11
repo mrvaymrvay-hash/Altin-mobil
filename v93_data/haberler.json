@@ -1,7 +1,7 @@
 {
   "surum": "V9.3",
-  "guncelleme": "2026-12-11T02:15:43.945149+00:00",
-  "haber_sayisi": 27,
+  "guncelleme": "2026-12-11T08:28:54.985167+00:00",
+  "haber_sayisi": 26,
   "kaynak_durumu": [
     {
       "kaynak": "FED",
@@ -11,7 +11,7 @@
     {
       "kaynak": "ECB",
       "durum": "BASARILI",
-      "haber_sayisi": 5
+      "haber_sayisi": 4
     },
     {
       "kaynak": "GOV.UK - FCDO",
@@ -251,15 +251,6 @@
       "baslik": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
       "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
       "tarih": "2026-12-04T13:00:00+00:00",
-      "olasi_etki": "Euro ve faiz etkisi incelenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "ECB",
-      "kategori": "Avrupa ekonomisi",
-      "baslik": "Boris Vujčić: The AI opportunity for the euro area and the ECB",
-      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204~b7cc128979.en.html",
-      "tarih": "2026-12-04T08:15:00+00:00",
       "olasi_etki": "Euro ve faiz etkisi incelenmeli",
       "yon": "BELIRSIZ"
     }
