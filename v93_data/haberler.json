@@ -1,6 +1,6 @@
 {
   "surum": "V9.3",
-  "guncelleme": "2026-12-10T19:59:41.789802+00:00",
+  "guncelleme": "2026-12-11T02:15:43.945149+00:00",
   "haber_sayisi": 27,
   "kaynak_durumu": [
     {
@@ -20,6 +20,24 @@
     }
   ],
   "haberler": [
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Iran’s repression carries chilling echoes of the response to the Women, Life, Freedom movement: UK Statement at the UN Third Committee",
+      "link": "https://www.gov.uk/government/speeches/irans-repression-carries-chilling-echoes-of-the-response-to-the-women-life-freedom-movement-uk-statement-at-the-un-third-committee",
+      "tarih": "2026-12-10T21:25:08+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Accountability in action and continuing these functions is an important part of ensuring the legacy of the International Residual Mechanism for Criminal Tribunals and its predecessor tribunals: UK statement at the UN Security Council",
+      "link": "https://www.gov.uk/government/speeches/accountability-in-action-and-continuing-these-functions-is-----an-important-part-of-ensuring-the-legacy-of-the-international-residual-mechanism-for-cr",
+      "tarih": "2026-12-10T21:00:32+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
     {
       "kaynak": "GOV.UK - FCDO",
       "kategori": "Jeopolitik risk",
@@ -224,24 +242,6 @@
       "baslik": "Change of His Majesty’s Ambassador to Lebanon",
       "link": "https://www.gov.uk/government/news/change-of-his-majestys-ambassador-to-lebanon",
       "tarih": "2026-12-07T13:23:00+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "Speech by Blaise Metreweli, Chief of SIS, 5 December 2026",
-      "link": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
-      "tarih": "2026-12-05T10:41:00+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "Statement by the International Contact Group for the Great Lakes Region",
-      "link": "https://www.gov.uk/government/news/statement-by-the-international-contact-group-for-the-great-lakes-region",
-      "tarih": "2026-12-05T00:00:00+00:00",
       "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
       "yon": "BELIRSIZ"
     },
