@@ -1,7 +1,7 @@
 {
   "surum": "V9.3",
-  "guncelleme": "2026-12-11T08:28:54.985167+00:00",
-  "haber_sayisi": 26,
+  "guncelleme": "2026-12-11T14:16:12.538260+00:00",
+  "haber_sayisi": 25,
   "kaynak_durumu": [
     {
       "kaynak": "FED",
@@ -11,7 +11,7 @@
     {
       "kaynak": "ECB",
       "durum": "BASARILI",
-      "haber_sayisi": 4
+      "haber_sayisi": 3
     },
     {
       "kaynak": "GOV.UK - FCDO",
@@ -20,6 +20,24 @@
     }
   ],
   "haberler": [
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "The European Union's WTO Trade Policy Review: UK Statement - December 2026",
+      "link": "https://www.gov.uk/government/speeches/the-european-unions-wto-trade-policy-review-uk-statement-december-2026",
+      "tarih": "2026-12-11T10:18:59+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "UK condemns Russian disinformation and reaffirms support for Ukraine: UK statement to the OSCE",
+      "link": "https://www.gov.uk/government/speeches/uk-condemns-russian-disinformation-and-reaffirms-support-for-ukraine-uk-statement-to-the-osce",
+      "tarih": "2026-12-11T08:42:04+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
     {
       "kaynak": "GOV.UK - FCDO",
       "kategori": "Jeopolitik risk",
@@ -225,33 +243,6 @@
       "link": "https://www.gov.uk/government/speeches/myanmar-must-now-take-responsibility-for-its-actions-and-implement-the-icjs-judgment-uk-statement-at-the-un-security-council",
       "tarih": "2026-12-07T16:25:29+00:00",
       "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "UK statement for the 40th Special Session of the UN Human Rights Council to address the situation of human rights of Rohingya Muslims and other minorities in Myanmar, following the judgment of the International Court of Justice.",
-      "link": "https://www.gov.uk/government/speeches/uk-statement-for-the-40th-special-session-of-the-un-human-rights-council-to-address-the-situation-of-human-rights-of-rohingya-muslims-and-other-minori",
-      "tarih": "2026-12-07T13:44:07+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "Change of His Majesty’s Ambassador to Lebanon",
-      "link": "https://www.gov.uk/government/news/change-of-his-majestys-ambassador-to-lebanon",
-      "tarih": "2026-12-07T13:23:00+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "ECB",
-      "kategori": "Avrupa ekonomisi",
-      "baslik": "Philip R. Lane: The next decade of the EU’s economic governance framework: the role of independent fiscal institutions (IFIs)",
-      "link": "https://www.ecb.europa.eu//press/key/date/2026/html/ecb.sp261204_1~02a5cfc894.en.pdf",
-      "tarih": "2026-12-04T13:00:00+00:00",
-      "olasi_etki": "Euro ve faiz etkisi incelenmeli",
       "yon": "BELIRSIZ"
     }
   ]
