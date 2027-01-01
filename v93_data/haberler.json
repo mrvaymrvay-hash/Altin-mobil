@@ -1,7 +1,7 @@
 {
   "surum": "V9.3",
-  "guncelleme": "2027-01-01T07:29:41.016145+00:00",
-  "haber_sayisi": 5,
+  "guncelleme": "2027-01-01T20:18:36.188050+00:00",
+  "haber_sayisi": 4,
   "kaynak_durumu": [
     {
       "kaynak": "FED",
@@ -16,7 +16,7 @@
     {
       "kaynak": "GOV.UK - FCDO",
       "durum": "BASARILI",
-      "haber_sayisi": 4
+      "haber_sayisi": 3
     }
   ],
   "haberler": [
@@ -53,15 +53,6 @@
       "baslik": "The United Kingdom is concerned by developments in Cuba: UK statement at the UN Security Council",
       "link": "https://www.gov.uk/government/speeches/the-united-kingdom-is-concerned-by-developments-in-cuba-uk-statement-at-the-un-security-council",
       "tarih": "2026-12-29T16:25:00+00:00",
-      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
-      "yon": "BELIRSIZ"
-    },
-    {
-      "kaynak": "GOV.UK - FCDO",
-      "kategori": "Jeopolitik risk",
-      "baslik": "UK statement in support of Finland",
-      "link": "https://www.gov.uk/government/news/statement-in-support-of-finland",
-      "tarih": "2026-12-25T16:41:00+00:00",
       "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
       "yon": "BELIRSIZ"
     }
