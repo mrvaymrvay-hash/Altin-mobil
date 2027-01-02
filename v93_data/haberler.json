@@ -1,7 +1,7 @@
 {
   "surum": "V9.3",
-  "guncelleme": "2027-01-02T06:57:21.003189+00:00",
-  "haber_sayisi": 4,
+  "guncelleme": "2027-01-02T18:39:46.941177+00:00",
+  "haber_sayisi": 5,
   "kaynak_durumu": [
     {
       "kaynak": "FED",
@@ -16,10 +16,19 @@
     {
       "kaynak": "GOV.UK - FCDO",
       "durum": "BASARILI",
-      "haber_sayisi": 3
+      "haber_sayisi": 4
     }
   ],
   "haberler": [
+    {
+      "kaynak": "GOV.UK - FCDO",
+      "kategori": "Jeopolitik risk",
+      "baslik": "Middle East crisis updates",
+      "link": "https://www.gov.uk/government/news/middle-east-crisis-updates",
+      "tarih": "2027-01-02T10:18:00+00:00",
+      "olasi_etki": "Guvenli liman talebi acisindan izlenmeli",
+      "yon": "BELIRSIZ"
+    },
     {
       "kaynak": "FED",
       "kategori": "Para politikasi",
